@@ -18,6 +18,11 @@ function countCharacters(value) {
   return [...value].length;
 }
 
+function expectedTime(day) {
+  const totalMinutes = (18 * 60 + (day - 1) * 30) % (24 * 60);
+  return `${String(Math.floor(totalMinutes / 60)).padStart(2, "0")}:${String(totalMinutes % 60).padStart(2, "0")}`;
+}
+
 function getHook(post) {
   if (post.format === "compact_bullet_post") {
     const paragraphs = post.text.split("\n\n");
@@ -49,6 +54,7 @@ const paths = new Set();
 for (const [index, post] of posts.entries()) {
   const expectedDay = index + 1;
   if (post.day !== expectedDay) fail(`Post order mismatch at index ${index}.`);
+  if (post.time !== expectedTime(post.day)) fail(`Day ${post.day}: expected ${expectedTime(post.day)} IST, found ${post.time}.`);
   if (titles.has(post.title)) fail(`Duplicate title: ${post.title}`);
   if (paths.has(post.imageLocalPath)) fail(`Duplicate image path: ${post.imageLocalPath}`);
   titles.add(post.title);

@@ -14,6 +14,13 @@ const commonSources = [
   "https://x.com/dimitratech/status/2122378841997873222"
 ];
 
+function staggeredTime(day) {
+  const totalMinutes = (18 * 60 + (day - 1) * 30) % (24 * 60);
+  const hours = String(Math.floor(totalMinutes / 60)).padStart(2, "0");
+  const minutes = String(totalMinutes % 60).padStart(2, "0");
+  return `${hours}:${minutes}`;
+}
+
 function longPost(day, date, title, hook, sections, question, slug, visual) {
   const bullets = ["▪️", "◾", "🔹", "🔸"];
   const bullet = bullets[(day - 1) % bullets.length];
@@ -25,7 +32,7 @@ function longPost(day, date, title, hook, sections, question, slug, visual) {
   return {
     day,
     date,
-    time: "22:00",
+    time: staggeredTime(day),
     project: "Dimitra",
     handle: "@dimitratech",
     title,
@@ -44,7 +51,7 @@ function compactPost(day, date, title, hook, points, question, slug, visual) {
   return {
     day,
     date,
-    time: "22:00",
+    time: staggeredTime(day),
     project: "Dimitra",
     handle: "@dimitratech",
     title,
@@ -418,7 +425,7 @@ const calendar = {
   startDate: "2026-12-01",
   endDate: "2026-12-13",
   project: "Dimitra",
-  cadence: "daily, 22:00 Asia/Kolkata, pending final Buffer authorization",
+  cadence: "daily from 2026-12-01 through 2026-12-13, with the IST time advancing by 30 minutes per post from 18:00 through 00:00",
   composition: { longPosts: 9, compactBulletPosts: 4 },
   posts: posts.map(({ day, date, time, project, title, format, imageLocalPath, imageUrl }) => ({ day, date, time, project, title, format, imageLocalPath, imageUrl }))
 };
@@ -431,7 +438,7 @@ const review = [
   "",
   "Prepared from the official Dimitra X activity reviewed on 30 November 2026 and current Dimitra product/EUDR sources.",
   "",
-  "The dates and provisional 22:00 IST time shown here are production metadata only. They are not included in the Buffer post copy.",
+  "The dates and staggered IST times shown here are production metadata only. They are not included in the Buffer post copy.",
   "",
   ...posts.flatMap((post) => [
     `## Day ${post.day} — ${post.date} — ${post.title}`,

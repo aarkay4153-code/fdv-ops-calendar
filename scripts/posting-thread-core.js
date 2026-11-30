@@ -442,8 +442,8 @@ function validatePostingThread(post) {
     errors.push("missing or invalid date");
   }
   if (!post.title) errors.push("missing title");
-  if (post.format !== "long_x_post") {
-    errors.push("format must be long_x_post");
+  if (!["long_x_post", "compact_bullet_post"].includes(post.format)) {
+    errors.push("format must be long_x_post or compact_bullet_post");
   }
   if (typeof post.text !== "string" || !post.text.trim()) {
     errors.push("missing text");

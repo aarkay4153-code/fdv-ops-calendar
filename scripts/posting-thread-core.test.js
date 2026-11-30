@@ -9,6 +9,7 @@ const {
   defaultTargetDate,
   istDateTimeToUtcIso,
   scheduleBufferThread,
+  validatePostingThread,
   validatePostingThreads,
 } = require("./posting-thread-core");
 
@@ -129,6 +130,19 @@ test("scheduleBufferThread dry-run returns the selected long post and payload", 
   assert.equal(result.post.format, "long_x_post");
   assert.equal(result.dueAt, "2026-06-24T12:30:00.000Z");
   assert.equal(result.input.text, result.post.text);
+});
+
+test("compact bullet posts are valid Buffer posts", () => {
+  const compact = {
+    day: 10,
+    date: "2026-12-10",
+    title: "Seven shipment checks",
+    format: "compact_bullet_post",
+    text: "Short hook.\n\n▪️ First check.\n\n▪️ Second check.",
+    sections: [{ heading: "Seven shipment checks", bullets: ["First check", "Second check"] }],
+  };
+
+  assert.deepEqual(validatePostingThread(compact), []);
 });
 
 test("scheduleBufferThread can schedule a day number on a replacement date", async () => {

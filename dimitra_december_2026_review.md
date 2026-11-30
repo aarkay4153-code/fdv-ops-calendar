@@ -2,7 +2,7 @@
 
 Prepared from the official Dimitra X activity reviewed on 30 November 2026 and current Dimitra product/EUDR sources.
 
-The dates and provisional 22:00 IST time shown here are production metadata only. They are not included in the Buffer post copy.
+The dates and staggered IST times shown here are production metadata only. They are not included in the Buffer post copy.
 
 ## Day 1 — 2026-12-01 — The EUDR Deadline Is Not the Real Deadline
 

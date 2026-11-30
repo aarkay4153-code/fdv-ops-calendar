@@ -2,7 +2,7 @@
   "startDate": "2026-12-01",
   "endDate": "2026-12-13",
   "project": "Dimitra",
-  "cadence": "daily, 22:00 Asia/Kolkata, pending final Buffer authorization",
+  "cadence": "daily from 2026-12-01 through 2026-12-13, with the IST time advancing by 30 minutes per post from 18:00 through 00:00",
   "composition": {
     "longPosts": 9,
     "compactBulletPosts": 4
@@ -11,7 +11,7 @@
     {
       "day": 1,
       "date": "2026-12-01",
-      "time": "22:00",
+      "time": "18:00",
       "project": "Dimitra",
       "title": "The EUDR Deadline Is Not the Real Deadline",
       "format": "long_x_post",
@@ -21,7 +21,7 @@
     {
       "day": 2,
       "date": "2026-12-02",
-      "time": "22:00",
+      "time": "18:30",
       "project": "Dimitra",
       "title": "Traceability Usually Breaks After the Farm Gate",
       "format": "long_x_post",
@@ -31,7 +31,7 @@
     {
       "day": 3,
       "date": "2026-12-03",
-      "time": "22:00",
+      "time": "19:00",
       "project": "Dimitra",
       "title": "One Evidence Base, Many Buyer Templates",
       "format": "long_x_post",
@@ -41,7 +41,7 @@
     {
       "day": 4,
       "date": "2026-12-04",
-      "time": "22:00",
+      "time": "19:30",
       "project": "Dimitra",
       "title": "The Data Exists. The Connections Do Not.",
       "format": "long_x_post",
@@ -51,7 +51,7 @@
     {
       "day": 5,
       "date": "2026-12-05",
-      "time": "22:00",
+      "time": "20:00",
       "project": "Dimitra",
       "title": "Buyers and Lenders Read the Same Farm Differently",
       "format": "long_x_post",
@@ -61,7 +61,7 @@
     {
       "day": 6,
       "date": "2026-12-06",
-      "time": "22:00",
+      "time": "20:30",
       "project": "Dimitra",
       "title": "Offline-First Is Not a Feature. It Is the Field Reality.",
       "format": "long_x_post",
@@ -71,7 +71,7 @@
     {
       "day": 7,
       "date": "2026-12-07",
-      "time": "22:00",
+      "time": "21:00",
       "project": "Dimitra",
       "title": "A Polygon Is Not a Due-Diligence System",
       "format": "long_x_post",
@@ -81,7 +81,7 @@
     {
       "day": 8,
       "date": "2026-12-08",
-      "time": "22:00",
+      "time": "21:30",
       "project": "Dimitra",
       "title": "A Red Risk Flag Is Only the Start of the Work",
       "format": "long_x_post",
@@ -101,7 +101,7 @@
     {
       "day": 10,
       "date": "2026-12-10",
-      "time": "22:00",
+      "time": "22:30",
       "project": "Dimitra",
       "title": "Seven Things a Buyer Should See From One Shipment",
       "format": "compact_bullet_post",
@@ -111,7 +111,7 @@
     {
       "day": 11,
       "date": "2026-12-11",
-      "time": "22:00",
+      "time": "23:00",
       "project": "Dimitra",
       "title": "Six Signs Your Data Stack Will Struggle in an Audit",
       "format": "compact_bullet_post",
@@ -121,7 +121,7 @@
     {
       "day": 12,
       "date": "2026-12-12",
-      "time": "22:00",
+      "time": "23:30",
       "project": "Dimitra",
       "title": "Seven Handoffs Where Traceability Can Quietly Break",
       "format": "compact_bullet_post",
@@ -131,7 +131,7 @@
     {
       "day": 13,
       "date": "2026-12-13",
-      "time": "22:00",
+      "time": "00:00",
       "project": "Dimitra",
       "title": "Six Questions Before Anyone Says EUDR Ready",
       "format": "compact_bullet_post",
