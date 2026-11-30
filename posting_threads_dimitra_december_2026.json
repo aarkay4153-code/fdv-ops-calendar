@@ -1,0 +1,638 @@
+[
+  {
+    "day": 1,
+    "date": "2026-12-01",
+    "time": "22:00",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "The EUDR Deadline Is Not the Real Deadline",
+    "format": "long_x_post",
+    "text": "A regulation can begin on one date while the commercial deadline arrives earlier.\n\n@dimitratech is focused on the evidence buyers need before coffee or cacao reaches the shipment stage.\n\nHere is why waiting until 30 December leaves almost no room to recover 👇\n\nThe EUDR Deadline Is Not the Real Deadline\n\n1. Buyer time runs differently\n\n▪️ A buyer may need plot origin, legal-production records, and risk evidence before accepting a lot, not after the shipment is already assembled.\n\n▪️ That moves the practical deadline upstream into procurement, onboarding, and cooperative preparation.\n\n2. The missing record is rarely one file\n\n▪️ Farm boundaries, farmer identities, deliveries, processing events, and shipment records have to connect well enough for another party to follow the chain.\n\n▪️ A folder full of evidence is not the same thing as a defensible sequence.\n\n3. Why early testing matters\n\n▪️ Teams need time to find duplicated farmers, incomplete polygons, unlinked lots, and documents that cannot be matched to the right supplier.\n\n▪️ Those are operational problems, not formatting problems.\n\n4. The readiness test\n\n▪️ The strongest setup is one that can answer a buyer while the conversation is still happening.\n\n▪️ If proof takes weeks to reconstruct, the deadline has already arrived.\n\nWhat would be hardest for your team to retrieve today: the plot, the farmer, or the shipment trail?",
+    "sections": [
+      {
+        "heading": "Buyer time runs differently",
+        "bullets": [
+          "A buyer may need plot origin, legal-production records, and risk evidence before accepting a lot, not after the shipment is already assembled.",
+          "That moves the practical deadline upstream into procurement, onboarding, and cooperative preparation."
+        ]
+      },
+      {
+        "heading": "The missing record is rarely one file",
+        "bullets": [
+          "Farm boundaries, farmer identities, deliveries, processing events, and shipment records have to connect well enough for another party to follow the chain.",
+          "A folder full of evidence is not the same thing as a defensible sequence."
+        ]
+      },
+      {
+        "heading": "Why early testing matters",
+        "bullets": [
+          "Teams need time to find duplicated farmers, incomplete polygons, unlinked lots, and documents that cannot be matched to the right supplier.",
+          "Those are operational problems, not formatting problems."
+        ]
+      },
+      {
+        "heading": "The readiness test",
+        "bullets": [
+          "The strongest setup is one that can answer a buyer while the conversation is still happening.",
+          "If proof takes weeks to reconstruct, the deadline has already arrived."
+        ]
+      }
+    ],
+    "imagePrompt": "Use case: infographic-diagram. Asset type: portrait 4:5 X social infographic. Style: tactile editorial field-evidence dossier assembled by hand, not a digital render. Materials: torn recycled kraft paper, off-white archival forms, graphite, wax pencil, linocut agriculture, tracing-paper maps, thread, staples, rubber stamps, imperfect photocopy grain and subtle fingerprints. Palette: agricultural forest green, warm paper, charcoal and a restrained vermilion risk accent. Composition: asymmetric human-made layout, believable scale, distinct visual hierarchy, plenty of breathing room. People: when present, documentary and imperfect, natural working poses, no plastic skin or stock-photo expressions. Constraints: no title text, no captions, no labels, no numbers, no UI, no glossy 3D, no neon glow, no futuristic holograms, no generic AI symmetry, no watermark, no invented brand marks. Branding: leave a quiet lower-right paper tab for the exact Dimitra logo overlay; do not generate the logo inside the artwork. Scene: A tactile editorial evidence dossier about deadline readiness: torn calendar sheet, coffee shipment tag, plot map on tracing paper, red thread linking farm to buyer folder, hand-stamped approval and risk marks.",
+    "imageLocalPath": "images/dimitra-december-2026/day-01-real-deadline.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-01-real-deadline.png",
+    "sourceLinks": [
+      "https://dimitra.io/platform-overview/",
+      "https://dimitra.io/connected-farmer/",
+      "https://dimitra.io/connected-coffee2/",
+      "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/roles-and-responsibilities_en",
+      "https://x.com/dimitratech/status/2126385954906570864",
+      "https://x.com/dimitratech/status/2125989709046247825",
+      "https://x.com/dimitratech/status/2124945414218494046",
+      "https://x.com/dimitratech/status/2122755643312361906",
+      "https://x.com/dimitratech/status/2122378841997873222"
+    ]
+  },
+  {
+    "day": 2,
+    "date": "2026-12-02",
+    "time": "22:00",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Traceability Usually Breaks After the Farm Gate",
+    "format": "long_x_post",
+    "text": "A mapped farm can vanish inside an untraceable shipment.\n\n@dimitratech is connecting origin records to collecting, consolidation, processing, storage, and export events.\n\nLet us follow the lot through the places where its identity is most likely to get lost 👇\n\nTraceability Usually Breaks After the Farm Gate\n\n1. Origin is only the first link\n\n◾ A plot map can identify where production began, but buyers also need to understand how that production entered a specific commercial lot.\n\n◾ The chain becomes fragile when intake records and farmer records live apart.\n\n2. Aggregation creates the hard questions\n\n◾ Collecting stations combine deliveries, processors split and recombine batches, and warehouses may move inventory between containers.\n\n◾ Every transformation needs an event that preserves the relationship to origin.\n\n3. Why cooperative workflows matter\n\n◾ The people recording purchases, grades, weights, and transfers are often the real custodians of traceability.\n\n◾ Software has to fit their work instead of creating a parallel paperwork system.\n\n4. The durable outcome\n\n◾ A buyer should be able to move backward from shipment to lot, from lot to deliveries, and from deliveries to farms.\n\n◾ That is when traceability becomes usable evidence.\n\nWhere does chain of custody become most fragile in your supply chain?",
+    "sections": [
+      {
+        "heading": "Origin is only the first link",
+        "bullets": [
+          "A plot map can identify where production began, but buyers also need to understand how that production entered a specific commercial lot.",
+          "The chain becomes fragile when intake records and farmer records live apart."
+        ]
+      },
+      {
+        "heading": "Aggregation creates the hard questions",
+        "bullets": [
+          "Collecting stations combine deliveries, processors split and recombine batches, and warehouses may move inventory between containers.",
+          "Every transformation needs an event that preserves the relationship to origin."
+        ]
+      },
+      {
+        "heading": "Why cooperative workflows matter",
+        "bullets": [
+          "The people recording purchases, grades, weights, and transfers are often the real custodians of traceability.",
+          "Software has to fit their work instead of creating a parallel paperwork system."
+        ]
+      },
+      {
+        "heading": "The durable outcome",
+        "bullets": [
+          "A buyer should be able to move backward from shipment to lot, from lot to deliveries, and from deliveries to farms.",
+          "That is when traceability becomes usable evidence."
+        ]
+      }
+    ],
+    "imagePrompt": "Use case: infographic-diagram. Asset type: portrait 4:5 X social infographic. Style: tactile editorial field-evidence dossier assembled by hand, not a digital render. Materials: torn recycled kraft paper, off-white archival forms, graphite, wax pencil, linocut agriculture, tracing-paper maps, thread, staples, rubber stamps, imperfect photocopy grain and subtle fingerprints. Palette: agricultural forest green, warm paper, charcoal and a restrained vermilion risk accent. Composition: asymmetric human-made layout, believable scale, distinct visual hierarchy, plenty of breathing room. People: when present, documentary and imperfect, natural working poses, no plastic skin or stock-photo expressions. Constraints: no title text, no captions, no labels, no numbers, no UI, no glossy 3D, no neon glow, no futuristic holograms, no generic AI symmetry, no watermark, no invented brand marks. Branding: leave a quiet lower-right paper tab for the exact Dimitra logo overlay; do not generate the logo inside the artwork. Scene: A hand-assembled chain-of-custody foldout: farm sketch, collecting station receipts, drying rack, warehouse tag, container seal and buyer desk connected by stitched green thread, with one nearly broken link highlighted in vermilion.",
+    "imageLocalPath": "images/dimitra-december-2026/day-02-after-farm-gate.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-02-after-farm-gate.png",
+    "sourceLinks": [
+      "https://dimitra.io/platform-overview/",
+      "https://dimitra.io/connected-farmer/",
+      "https://dimitra.io/connected-coffee2/",
+      "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/roles-and-responsibilities_en",
+      "https://x.com/dimitratech/status/2126385954906570864",
+      "https://x.com/dimitratech/status/2125989709046247825",
+      "https://x.com/dimitratech/status/2124945414218494046",
+      "https://x.com/dimitratech/status/2122755643312361906",
+      "https://x.com/dimitratech/status/2122378841997873222"
+    ]
+  },
+  {
+    "day": 3,
+    "date": "2026-12-03",
+    "time": "22:00",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "One Evidence Base, Many Buyer Templates",
+    "format": "long_x_post",
+    "text": "The same sustainability evidence gets copied into five forms.\n\n@dimitratech ESG Compass is built around structuring field and supply-chain data once, then reusing it across reporting needs.\n\nHere is what changes when the record survives the template 👇\n\nOne Evidence Base, Many Buyer Templates\n\n1. Templates are not the underlying truth\n\n🔹 A buyer questionnaire, lender review, ESG report, and internal scorecard may ask different questions about the same farm activity.\n\n🔹 Re-entering the answer each time creates drift and avoidable errors.\n\n2. Structure creates reuse\n\n🔹 Consistent farmer, plot, practice, and supply-chain records can be mapped into different frameworks without rebuilding the evidence from scratch.\n\n🔹 The value sits in the stable record beneath the report.\n\n3. Comparability becomes possible\n\n🔹 Shared definitions let program teams compare suppliers, regions, and reporting periods without forcing every source document into the same visual format.\n\n🔹 That makes gaps easier to see before an external review.\n\n4. The practical payoff\n\n🔹 Teams spend less time copying answers and more time resolving missing proof or improving performance.\n\n🔹 Reporting becomes an output of operations rather than a separate annual rescue project.\n\nWhich report does your team rebuild most often from the same underlying data?",
+    "sections": [
+      {
+        "heading": "Templates are not the underlying truth",
+        "bullets": [
+          "A buyer questionnaire, lender review, ESG report, and internal scorecard may ask different questions about the same farm activity.",
+          "Re-entering the answer each time creates drift and avoidable errors."
+        ]
+      },
+      {
+        "heading": "Structure creates reuse",
+        "bullets": [
+          "Consistent farmer, plot, practice, and supply-chain records can be mapped into different frameworks without rebuilding the evidence from scratch.",
+          "The value sits in the stable record beneath the report."
+        ]
+      },
+      {
+        "heading": "Comparability becomes possible",
+        "bullets": [
+          "Shared definitions let program teams compare suppliers, regions, and reporting periods without forcing every source document into the same visual format.",
+          "That makes gaps easier to see before an external review."
+        ]
+      },
+      {
+        "heading": "The practical payoff",
+        "bullets": [
+          "Teams spend less time copying answers and more time resolving missing proof or improving performance.",
+          "Reporting becomes an output of operations rather than a separate annual rescue project."
+        ]
+      }
+    ],
+    "imagePrompt": "Use case: infographic-diagram. Asset type: portrait 4:5 X social infographic. Style: tactile editorial field-evidence dossier assembled by hand, not a digital render. Materials: torn recycled kraft paper, off-white archival forms, graphite, wax pencil, linocut agriculture, tracing-paper maps, thread, staples, rubber stamps, imperfect photocopy grain and subtle fingerprints. Palette: agricultural forest green, warm paper, charcoal and a restrained vermilion risk accent. Composition: asymmetric human-made layout, believable scale, distinct visual hierarchy, plenty of breathing room. People: when present, documentary and imperfect, natural working poses, no plastic skin or stock-photo expressions. Constraints: no title text, no captions, no labels, no numbers, no UI, no glossy 3D, no neon glow, no futuristic holograms, no generic AI symmetry, no watermark, no invented brand marks. Branding: leave a quiet lower-right paper tab for the exact Dimitra logo overlay; do not generate the logo inside the artwork. Scene: An editorial desk collage with one central field ledger feeding several differently shaped buyer forms through translucent tracing-paper overlays, rubber stamps, pencil annotations and green carbon-copy marks.",
+    "imageLocalPath": "images/dimitra-december-2026/day-03-one-evidence-base.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-03-one-evidence-base.png",
+    "sourceLinks": [
+      "https://dimitra.io/platform-overview/",
+      "https://dimitra.io/connected-farmer/",
+      "https://dimitra.io/connected-coffee2/",
+      "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/roles-and-responsibilities_en",
+      "https://x.com/dimitratech/status/2126385954906570864",
+      "https://x.com/dimitratech/status/2125989709046247825",
+      "https://x.com/dimitratech/status/2124945414218494046",
+      "https://x.com/dimitratech/status/2122755643312361906",
+      "https://x.com/dimitratech/status/2122378841997873222"
+    ]
+  },
+  {
+    "day": 4,
+    "date": "2026-12-04",
+    "time": "22:00",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "The Data Exists. The Connections Do Not.",
+    "format": "long_x_post",
+    "text": "Compliance failures often begin with data that cannot find its neighbour.\n\n@dimitratech is tackling consolidation across farm, lot, document, and risk systems.\n\nLet us see why four correct databases can still produce one weak answer on demand 👇\n\nThe Data Exists. The Connections Do Not.\n\n1. Correct records can still be disconnected\n\n🔸 A farmer registry may be accurate while the warehouse system uses different names, identifiers, or spelling for the same supplier.\n\n🔸 The issue appears only when a shipment has to be reconstructed.\n\n2. Identifiers carry the workload\n\n🔸 Stable links between farmer, plot, delivery, lot, and shipment allow information to travel without relying on manual memory.\n\n🔸 Weak identifiers turn every audit into a matching exercise.\n\n3. Consolidation needs rules\n\n🔸 Combining systems is not simply importing files; teams must decide which record wins when dates, names, boundaries, or quantities disagree.\n\n🔸 Those decisions need an audit trail of their own.\n\n4. What good looks like\n\n🔸 The user should be able to start with a shipment and retrieve the connected evidence without opening four applications and a spreadsheet.\n\n🔸 That is the difference between stored data and operational proof.\n\nWhich two systems inside your organization struggle most to agree?",
+    "sections": [
+      {
+        "heading": "Correct records can still be disconnected",
+        "bullets": [
+          "A farmer registry may be accurate while the warehouse system uses different names, identifiers, or spelling for the same supplier.",
+          "The issue appears only when a shipment has to be reconstructed."
+        ]
+      },
+      {
+        "heading": "Identifiers carry the workload",
+        "bullets": [
+          "Stable links between farmer, plot, delivery, lot, and shipment allow information to travel without relying on manual memory.",
+          "Weak identifiers turn every audit into a matching exercise."
+        ]
+      },
+      {
+        "heading": "Consolidation needs rules",
+        "bullets": [
+          "Combining systems is not simply importing files; teams must decide which record wins when dates, names, boundaries, or quantities disagree.",
+          "Those decisions need an audit trail of their own."
+        ]
+      },
+      {
+        "heading": "What good looks like",
+        "bullets": [
+          "The user should be able to start with a shipment and retrieve the connected evidence without opening four applications and a spreadsheet.",
+          "That is the difference between stored data and operational proof."
+        ]
+      }
+    ],
+    "imagePrompt": "Use case: infographic-diagram. Asset type: portrait 4:5 X social infographic. Style: tactile editorial field-evidence dossier assembled by hand, not a digital render. Materials: torn recycled kraft paper, off-white archival forms, graphite, wax pencil, linocut agriculture, tracing-paper maps, thread, staples, rubber stamps, imperfect photocopy grain and subtle fingerprints. Palette: agricultural forest green, warm paper, charcoal and a restrained vermilion risk accent. Composition: asymmetric human-made layout, believable scale, distinct visual hierarchy, plenty of breathing room. People: when present, documentary and imperfect, natural working poses, no plastic skin or stock-photo expressions. Constraints: no title text, no captions, no labels, no numbers, no UI, no glossy 3D, no neon glow, no futuristic holograms, no generic AI symmetry, no watermark, no invented brand marks. Branding: leave a quiet lower-right paper tab for the exact Dimitra logo overlay; do not generate the logo inside the artwork. Scene: A physical evidence board made from four mismatched ledgers, punch cards and map fragments that fail to align until green thread and matching stamped IDs connect them into one shipment record.",
+    "imageLocalPath": "images/dimitra-december-2026/day-04-connections-not-data.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-04-connections-not-data.png",
+    "sourceLinks": [
+      "https://dimitra.io/platform-overview/",
+      "https://dimitra.io/connected-farmer/",
+      "https://dimitra.io/connected-coffee2/",
+      "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/roles-and-responsibilities_en",
+      "https://x.com/dimitratech/status/2126385954906570864",
+      "https://x.com/dimitratech/status/2125989709046247825",
+      "https://x.com/dimitratech/status/2124945414218494046",
+      "https://x.com/dimitratech/status/2122755643312361906",
+      "https://x.com/dimitratech/status/2122378841997873222"
+    ]
+  },
+  {
+    "day": 5,
+    "date": "2026-12-05",
+    "time": "22:00",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Buyers and Lenders Read the Same Farm Differently",
+    "format": "long_x_post",
+    "text": "The buyer asks whether a shipment is defensible. The lender asks whether the business is dependable.\n\n@dimitratech can connect both conversations to the same farm and supply-chain evidence.\n\nHere is where their questions overlap, and where they do not 👇\n\nBuyers and Lenders Read the Same Farm Differently\n\n1. The buyer starts with the product\n\n▪️ Origin, chain of custody, quality, legality, and environmental risk shape whether a lot can enter a market or meet a contract.\n\n▪️ The focus is the shipment and the evidence attached to it.\n\n2. The lender starts with the operation\n\n▪️ Production history, delivery behaviour, inventory, cash-flow timing, and operational consistency can help explain whether financing is likely to be repaid.\n\n▪️ The focus is continuity across seasons.\n\n3. The shared foundation\n\n▪️ Farmer identity, mapped plots, harvest records, deliveries, and verified transactions can support both views when the data is complete and permissioned appropriately.\n\n▪️ One workflow can create several useful outputs.\n\n4. The boundary that matters\n\n▪️ More data does not automatically mean a financing decision or buyer approval; standards, underwriting, verification, and commercial judgement still apply.\n\n▪️ Infrastructure strengthens the case. It does not replace the decision-maker.\n\nIf you could improve one record for both buyers and lenders, which would you choose?",
+    "sections": [
+      {
+        "heading": "The buyer starts with the product",
+        "bullets": [
+          "Origin, chain of custody, quality, legality, and environmental risk shape whether a lot can enter a market or meet a contract.",
+          "The focus is the shipment and the evidence attached to it."
+        ]
+      },
+      {
+        "heading": "The lender starts with the operation",
+        "bullets": [
+          "Production history, delivery behaviour, inventory, cash-flow timing, and operational consistency can help explain whether financing is likely to be repaid.",
+          "The focus is continuity across seasons."
+        ]
+      },
+      {
+        "heading": "The shared foundation",
+        "bullets": [
+          "Farmer identity, mapped plots, harvest records, deliveries, and verified transactions can support both views when the data is complete and permissioned appropriately.",
+          "One workflow can create several useful outputs."
+        ]
+      },
+      {
+        "heading": "The boundary that matters",
+        "bullets": [
+          "More data does not automatically mean a financing decision or buyer approval; standards, underwriting, verification, and commercial judgement still apply.",
+          "Infrastructure strengthens the case. It does not replace the decision-maker."
+        ]
+      }
+    ],
+    "imagePrompt": "Use case: infographic-diagram. Asset type: portrait 4:5 X social infographic. Style: tactile editorial field-evidence dossier assembled by hand, not a digital render. Materials: torn recycled kraft paper, off-white archival forms, graphite, wax pencil, linocut agriculture, tracing-paper maps, thread, staples, rubber stamps, imperfect photocopy grain and subtle fingerprints. Palette: agricultural forest green, warm paper, charcoal and a restrained vermilion risk accent. Composition: asymmetric human-made layout, believable scale, distinct visual hierarchy, plenty of breathing room. People: when present, documentary and imperfect, natural working poses, no plastic skin or stock-photo expressions. Constraints: no title text, no captions, no labels, no numbers, no UI, no glossy 3D, no neon glow, no futuristic holograms, no generic AI symmetry, no watermark, no invented brand marks. Branding: leave a quiet lower-right paper tab for the exact Dimitra logo overlay; do not generate the logo inside the artwork. Scene: A split-screen analogue dossier: left side a buyer inspecting a sealed coffee lot and chain-of-custody file, right side a lender reviewing seasonal farm ledgers, both connected to the same central farmer map by green thread.",
+    "imageLocalPath": "images/dimitra-december-2026/day-05-buyers-and-lenders.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-05-buyers-and-lenders.png",
+    "sourceLinks": [
+      "https://dimitra.io/platform-overview/",
+      "https://dimitra.io/connected-farmer/",
+      "https://dimitra.io/connected-coffee2/",
+      "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/roles-and-responsibilities_en",
+      "https://x.com/dimitratech/status/2126385954906570864",
+      "https://x.com/dimitratech/status/2125989709046247825",
+      "https://x.com/dimitratech/status/2124945414218494046",
+      "https://x.com/dimitratech/status/2122755643312361906",
+      "https://x.com/dimitratech/status/2122378841997873222"
+    ]
+  },
+  {
+    "day": 6,
+    "date": "2026-12-06",
+    "time": "22:00",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Offline-First Is Not a Feature. It Is the Field Reality.",
+    "format": "long_x_post",
+    "text": "A farm record fails if it only works where the signal is strong.\n\n@dimitratech Connected Farmer is designed for low connectivity, shared devices, and producer networks.\n\nHere is why reliable syncing actually matters more than a polished dashboard 👇\n\nOffline-First Is Not a Feature. It Is the Field Reality.\n\n1. The field cannot wait for perfect connectivity\n\n◾ Onboarding, plot visits, and activity records often happen far from stable mobile data, especially across dispersed smallholder networks.\n\n◾ Workflows need to continue even when the connection does not.\n\n2. Capture first, sync carefully\n\n◾ Offline-first design lets field teams record essential information at the source and consolidate it when a reliable connection returns.\n\n◾ The difficult part is preventing duplicates, conflicts, and silent data loss.\n\n3. Shared devices change the design\n\n◾ One field officer may support many farmers, and one device may move across teams or villages.\n\n◾ Permissions, identity checks, and clear handoffs become part of data quality.\n\n4. The adoption test\n\n◾ The best field system reduces repeat visits and administrative burden instead of turning every farmer into a data-entry operator.\n\n◾ Usability is part of traceability.\n\nWhat breaks first in your field workflow when connectivity disappears?",
+    "sections": [
+      {
+        "heading": "The field cannot wait for perfect connectivity",
+        "bullets": [
+          "Onboarding, plot visits, and activity records often happen far from stable mobile data, especially across dispersed smallholder networks.",
+          "Workflows need to continue even when the connection does not."
+        ]
+      },
+      {
+        "heading": "Capture first, sync carefully",
+        "bullets": [
+          "Offline-first design lets field teams record essential information at the source and consolidate it when a reliable connection returns.",
+          "The difficult part is preventing duplicates, conflicts, and silent data loss."
+        ]
+      },
+      {
+        "heading": "Shared devices change the design",
+        "bullets": [
+          "One field officer may support many farmers, and one device may move across teams or villages.",
+          "Permissions, identity checks, and clear handoffs become part of data quality."
+        ]
+      },
+      {
+        "heading": "The adoption test",
+        "bullets": [
+          "The best field system reduces repeat visits and administrative burden instead of turning every farmer into a data-entry operator.",
+          "Usability is part of traceability."
+        ]
+      }
+    ],
+    "imagePrompt": "Use case: infographic-diagram. Asset type: portrait 4:5 X social infographic. Style: tactile editorial field-evidence dossier assembled by hand, not a digital render. Materials: torn recycled kraft paper, off-white archival forms, graphite, wax pencil, linocut agriculture, tracing-paper maps, thread, staples, rubber stamps, imperfect photocopy grain and subtle fingerprints. Palette: agricultural forest green, warm paper, charcoal and a restrained vermilion risk accent. Composition: asymmetric human-made layout, believable scale, distinct visual hierarchy, plenty of breathing room. People: when present, documentary and imperfect, natural working poses, no plastic skin or stock-photo expressions. Constraints: no title text, no captions, no labels, no numbers, no UI, no glossy 3D, no neon glow, no futuristic holograms, no generic AI symmetry, no watermark, no invented brand marks. Branding: leave a quiet lower-right paper tab for the exact Dimitra logo overlay; do not generate the logo inside the artwork. Scene: A documentary field notebook scene: agronomist and farmer recording a plot on a phone with no signal, paper backup and hand-drawn map nearby, later syncing at a cooperative office through a stitched green line.",
+    "imageLocalPath": "images/dimitra-december-2026/day-06-offline-first.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-06-offline-first.png",
+    "sourceLinks": [
+      "https://dimitra.io/platform-overview/",
+      "https://dimitra.io/connected-farmer/",
+      "https://dimitra.io/connected-coffee2/",
+      "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/roles-and-responsibilities_en",
+      "https://x.com/dimitratech/status/2126385954906570864",
+      "https://x.com/dimitratech/status/2125989709046247825",
+      "https://x.com/dimitratech/status/2124945414218494046",
+      "https://x.com/dimitratech/status/2122755643312361906",
+      "https://x.com/dimitratech/status/2122378841997873222"
+    ]
+  },
+  {
+    "day": 7,
+    "date": "2026-12-07",
+    "time": "22:00",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "A Polygon Is Not a Due-Diligence System",
+    "format": "long_x_post",
+    "text": "A farm boundary feels like progress because it creates something visible.\n\n@dimitratech combines mapping with supplier data, risk screening, traceability, and records.\n\nHere is why the polygon is the beginning of the evidence, not the end 👇\n\nA Polygon Is Not a Due-Diligence System\n\n1. Location answers one question\n\n🔹 A farm boundary shows where production is associated, which is essential for land-use and deforestation-risk analysis.\n\n🔹 It does not prove who supplied a shipment or whether production followed every applicable law.\n\n2. Risk needs context\n\n🔹 Satellite analysis can flag land-cover change, but teams may still need dates, local evidence, ownership records, or field verification to interpret the signal.\n\n🔹 A coloured map is not a final judgement.\n\n3. Traceability joins geography to commerce\n\n🔹 Deliveries and lots must remain linked to the mapped farms as product moves through collection, processing, storage, and export.\n\n🔹 Otherwise the risk result cannot follow the goods.\n\n4. The stronger answer\n\n🔹 Mapping becomes useful when it sits inside a workflow that can explain origin, risk, remediation, and chain of custody together.\n\n🔹 That is what makes the evidence defensible.\n\nWhat proof would you want to see alongside a farm polygon?",
+    "sections": [
+      {
+        "heading": "Location answers one question",
+        "bullets": [
+          "A farm boundary shows where production is associated, which is essential for land-use and deforestation-risk analysis.",
+          "It does not prove who supplied a shipment or whether production followed every applicable law."
+        ]
+      },
+      {
+        "heading": "Risk needs context",
+        "bullets": [
+          "Satellite analysis can flag land-cover change, but teams may still need dates, local evidence, ownership records, or field verification to interpret the signal.",
+          "A coloured map is not a final judgement."
+        ]
+      },
+      {
+        "heading": "Traceability joins geography to commerce",
+        "bullets": [
+          "Deliveries and lots must remain linked to the mapped farms as product moves through collection, processing, storage, and export.",
+          "Otherwise the risk result cannot follow the goods."
+        ]
+      },
+      {
+        "heading": "The stronger answer",
+        "bullets": [
+          "Mapping becomes useful when it sits inside a workflow that can explain origin, risk, remediation, and chain of custody together.",
+          "That is what makes the evidence defensible."
+        ]
+      }
+    ],
+    "imagePrompt": "Use case: infographic-diagram. Asset type: portrait 4:5 X social infographic. Style: tactile editorial field-evidence dossier assembled by hand, not a digital render. Materials: torn recycled kraft paper, off-white archival forms, graphite, wax pencil, linocut agriculture, tracing-paper maps, thread, staples, rubber stamps, imperfect photocopy grain and subtle fingerprints. Palette: agricultural forest green, warm paper, charcoal and a restrained vermilion risk accent. Composition: asymmetric human-made layout, believable scale, distinct visual hierarchy, plenty of breathing room. People: when present, documentary and imperfect, natural working poses, no plastic skin or stock-photo expressions. Constraints: no title text, no captions, no labels, no numbers, no UI, no glossy 3D, no neon glow, no futuristic holograms, no generic AI symmetry, no watermark, no invented brand marks. Branding: leave a quiet lower-right paper tab for the exact Dimitra logo overlay; do not generate the logo inside the artwork. Scene: A layered tracing-paper map dossier: green farm polygon on satellite texture, supplier card, land-use history, delivery receipt and shipment tag stacked physically, with annotations showing that the polygon is only one layer.",
+    "imageLocalPath": "images/dimitra-december-2026/day-07-polygon-not-system.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-07-polygon-not-system.png",
+    "sourceLinks": [
+      "https://dimitra.io/platform-overview/",
+      "https://dimitra.io/connected-farmer/",
+      "https://dimitra.io/connected-coffee2/",
+      "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/roles-and-responsibilities_en",
+      "https://x.com/dimitratech/status/2126385954906570864",
+      "https://x.com/dimitratech/status/2125989709046247825",
+      "https://x.com/dimitratech/status/2124945414218494046",
+      "https://x.com/dimitratech/status/2122755643312361906",
+      "https://x.com/dimitratech/status/2122378841997873222"
+    ]
+  },
+  {
+    "day": 8,
+    "date": "2026-12-08",
+    "time": "22:00",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "A Red Risk Flag Is Only the Start of the Work",
+    "format": "long_x_post",
+    "text": "Risk dashboards make danger look tidy. Real remediation rarely is.\n\n@dimitratech can bring satellite screening, field records, and follow-up evidence into one environmental workflow.\n\nLet us trace what should happen after a plot turns red on the map 👇\n\nA Red Risk Flag Is Only the Start of the Work\n\n1. A flag is not a verdict\n\n🔸 Automated screening can surface areas that deserve review, but cloud cover, boundary errors, timing, or land-use context may affect interpretation.\n\n🔸 The result needs a documented next step.\n\n2. Verification creates the case file\n\n🔸 Teams may review imagery, correct boundaries, request documents, visit the field, or gather local evidence before deciding how to classify the risk.\n\n🔸 Each action should remain attached to the original alert.\n\n3. Remediation must be visible\n\n🔸 If a supplier needs corrective action, the workflow should record responsibility, deadline, evidence, and the outcome of the follow-up.\n\n🔸 A closed alert without a trail creates a new audit question.\n\n4. The trust test\n\n🔸 A defensible system explains not only which plots were flagged, but how uncertainty was investigated and resolved.\n\n🔸 That turns screening into due diligence.\n\nHow does your team document the journey from alert to resolution?",
+    "sections": [
+      {
+        "heading": "A flag is not a verdict",
+        "bullets": [
+          "Automated screening can surface areas that deserve review, but cloud cover, boundary errors, timing, or land-use context may affect interpretation.",
+          "The result needs a documented next step."
+        ]
+      },
+      {
+        "heading": "Verification creates the case file",
+        "bullets": [
+          "Teams may review imagery, correct boundaries, request documents, visit the field, or gather local evidence before deciding how to classify the risk.",
+          "Each action should remain attached to the original alert."
+        ]
+      },
+      {
+        "heading": "Remediation must be visible",
+        "bullets": [
+          "If a supplier needs corrective action, the workflow should record responsibility, deadline, evidence, and the outcome of the follow-up.",
+          "A closed alert without a trail creates a new audit question."
+        ]
+      },
+      {
+        "heading": "The trust test",
+        "bullets": [
+          "A defensible system explains not only which plots were flagged, but how uncertainty was investigated and resolved.",
+          "That turns screening into due diligence."
+        ]
+      }
+    ],
+    "imagePrompt": "Use case: infographic-diagram. Asset type: portrait 4:5 X social infographic. Style: tactile editorial field-evidence dossier assembled by hand, not a digital render. Materials: torn recycled kraft paper, off-white archival forms, graphite, wax pencil, linocut agriculture, tracing-paper maps, thread, staples, rubber stamps, imperfect photocopy grain and subtle fingerprints. Palette: agricultural forest green, warm paper, charcoal and a restrained vermilion risk accent. Composition: asymmetric human-made layout, believable scale, distinct visual hierarchy, plenty of breathing room. People: when present, documentary and imperfect, natural working poses, no plastic skin or stock-photo expressions. Constraints: no title text, no captions, no labels, no numbers, no UI, no glossy 3D, no neon glow, no futuristic holograms, no generic AI symmetry, no watermark, no invented brand marks. Branding: leave a quiet lower-right paper tab for the exact Dimitra logo overlay; do not generate the logo inside the artwork. Scene: An investigative case-file collage: red stamped plot alert, magnified satellite print, corrected boundary tracing, field photograph, signed follow-up note and final green resolution stamp, all joined by hand-drawn arrows.",
+    "imageLocalPath": "images/dimitra-december-2026/day-08-risk-to-remediation.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-08-risk-to-remediation.png",
+    "sourceLinks": [
+      "https://dimitra.io/platform-overview/",
+      "https://dimitra.io/connected-farmer/",
+      "https://dimitra.io/connected-coffee2/",
+      "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/roles-and-responsibilities_en",
+      "https://x.com/dimitratech/status/2126385954906570864",
+      "https://x.com/dimitratech/status/2125989709046247825",
+      "https://x.com/dimitratech/status/2124945414218494046",
+      "https://x.com/dimitratech/status/2122755643312361906",
+      "https://x.com/dimitratech/status/2122378841997873222"
+    ]
+  },
+  {
+    "day": 9,
+    "date": "2026-12-09",
+    "time": "22:00",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Traceability Becomes Valuable When It Protects the Contract",
+    "format": "long_x_post",
+    "text": "Traceability is often treated as a compliance cost. That misses the commercial question.\n\n@dimitratech helps cooperatives turn farm and shipment records into buyer-ready evidence.\n\nHere is how proof can move from an audit expense to contract infrastructure 👇\n\nTraceability Becomes Valuable When It Protects the Contract\n\n1. Contracts depend on confidence\n\n▪️ Buyers want to know that origin claims, quality records, legal production, and environmental evidence will still stand when a shipment is challenged.\n\n▪️ Reliable records reduce unpleasant surprises.\n\n2. Speed changes negotiations\n\n▪️ A cooperative that can retrieve plot and lot evidence during the buyer conversation can answer questions before uncertainty turns into delay.\n\n▪️ That does not guarantee a contract, but it improves readiness.\n\n3. Repeatability matters more than one perfect shipment\n\n▪️ Commercial trust grows when the same workflow works across suppliers, seasons, and lots rather than being reconstructed for one showcase transaction.\n\n▪️ Consistency is part of the product.\n\n4. The lasting measure\n\n▪️ The strongest traceability system is not the one with the most dashboards; it is the one that helps good suppliers remain usable to demanding markets.\n\n▪️ That is where compliance begins to support revenue.\n\nWhich buyer question currently creates the longest delay for your team?",
+    "sections": [
+      {
+        "heading": "Contracts depend on confidence",
+        "bullets": [
+          "Buyers want to know that origin claims, quality records, legal production, and environmental evidence will still stand when a shipment is challenged.",
+          "Reliable records reduce unpleasant surprises."
+        ]
+      },
+      {
+        "heading": "Speed changes negotiations",
+        "bullets": [
+          "A cooperative that can retrieve plot and lot evidence during the buyer conversation can answer questions before uncertainty turns into delay.",
+          "That does not guarantee a contract, but it improves readiness."
+        ]
+      },
+      {
+        "heading": "Repeatability matters more than one perfect shipment",
+        "bullets": [
+          "Commercial trust grows when the same workflow works across suppliers, seasons, and lots rather than being reconstructed for one showcase transaction.",
+          "Consistency is part of the product."
+        ]
+      },
+      {
+        "heading": "The lasting measure",
+        "bullets": [
+          "The strongest traceability system is not the one with the most dashboards; it is the one that helps good suppliers remain usable to demanding markets.",
+          "That is where compliance begins to support revenue."
+        ]
+      }
+    ],
+    "imagePrompt": "Use case: infographic-diagram. Asset type: portrait 4:5 X social infographic. Style: tactile editorial field-evidence dossier assembled by hand, not a digital render. Materials: torn recycled kraft paper, off-white archival forms, graphite, wax pencil, linocut agriculture, tracing-paper maps, thread, staples, rubber stamps, imperfect photocopy grain and subtle fingerprints. Palette: agricultural forest green, warm paper, charcoal and a restrained vermilion risk accent. Composition: asymmetric human-made layout, believable scale, distinct visual hierarchy, plenty of breathing room. People: when present, documentary and imperfect, natural working poses, no plastic skin or stock-photo expressions. Constraints: no title text, no captions, no labels, no numbers, no UI, no glossy 3D, no neon glow, no futuristic holograms, no generic AI symmetry, no watermark, no invented brand marks. Branding: leave a quiet lower-right paper tab for the exact Dimitra logo overlay; do not generate the logo inside the artwork. Scene: A tactile commercial dossier: cooperative shipment ledger passes across a negotiating table to a buyer, with verified farm map, quality card and lot history fanned out like evidence exhibits; restrained green approval stamps.",
+    "imageLocalPath": "images/dimitra-december-2026/day-09-contract-infrastructure.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-09-contract-infrastructure.png",
+    "sourceLinks": [
+      "https://dimitra.io/platform-overview/",
+      "https://dimitra.io/connected-farmer/",
+      "https://dimitra.io/connected-coffee2/",
+      "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/roles-and-responsibilities_en",
+      "https://x.com/dimitratech/status/2126385954906570864",
+      "https://x.com/dimitratech/status/2125989709046247825",
+      "https://x.com/dimitratech/status/2124945414218494046",
+      "https://x.com/dimitratech/status/2122755643312361906",
+      "https://x.com/dimitratech/status/2122378841997873222"
+    ]
+  },
+  {
+    "day": 10,
+    "date": "2026-12-10",
+    "time": "22:00",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Seven Things a Buyer Should See From One Shipment",
+    "format": "compact_bullet_post",
+    "text": "A shipment should not need a detective story before a buyer can trust it.\n\n@dimitratech is connecting origin, handling, risk, and lot records into one usable evidence trail.\n\nHere are seven answers the shipment record should make easy to retrieve 👇\n\n▪️ Which farms and plots supplied the product.\n\n▪️ Which farmers and deliveries formed each lot.\n\n▪️ Where lots were combined, split, processed, or stored.\n\n▪️ Which environmental and legal checks were completed.\n\n▪️ Which quality or grading events changed the product record.\n\n▪️ Who handled each important transfer or approval.\n\n▪️ Which unresolved exception still needs attention.\n\nWhich of these seven answers takes your team the longest to produce?",
+    "sections": [
+      {
+        "heading": "Seven Things a Buyer Should See From One Shipment",
+        "bullets": [
+          "Which farms and plots supplied the product.",
+          "Which farmers and deliveries formed each lot.",
+          "Where lots were combined, split, processed, or stored.",
+          "Which environmental and legal checks were completed.",
+          "Which quality or grading events changed the product record.",
+          "Who handled each important transfer or approval.",
+          "Which unresolved exception still needs attention."
+        ]
+      }
+    ],
+    "imagePrompt": "Use case: infographic-diagram. Asset type: portrait 4:5 X social infographic. Style: tactile editorial field-evidence dossier assembled by hand, not a digital render. Materials: torn recycled kraft paper, off-white archival forms, graphite, wax pencil, linocut agriculture, tracing-paper maps, thread, staples, rubber stamps, imperfect photocopy grain and subtle fingerprints. Palette: agricultural forest green, warm paper, charcoal and a restrained vermilion risk accent. Composition: asymmetric human-made layout, believable scale, distinct visual hierarchy, plenty of breathing room. People: when present, documentary and imperfect, natural working poses, no plastic skin or stock-photo expressions. Constraints: no title text, no captions, no labels, no numbers, no UI, no glossy 3D, no neon glow, no futuristic holograms, no generic AI symmetry, no watermark, no invented brand marks. Branding: leave a quiet lower-right paper tab for the exact Dimitra logo overlay; do not generate the logo inside the artwork. Scene: A seven-panel analogue infographic laid out like an evidence contact sheet: plot, farmer, delivery, processor, warehouse, risk check and shipment seal, each represented by a distinct linocut icon and connected by green thread.",
+    "imageLocalPath": "images/dimitra-december-2026/day-10-seven-shipment-answers.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-10-seven-shipment-answers.png",
+    "sourceLinks": [
+      "https://dimitra.io/platform-overview/",
+      "https://dimitra.io/connected-farmer/",
+      "https://dimitra.io/connected-coffee2/",
+      "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/roles-and-responsibilities_en",
+      "https://x.com/dimitratech/status/2126385954906570864",
+      "https://x.com/dimitratech/status/2125989709046247825",
+      "https://x.com/dimitratech/status/2124945414218494046",
+      "https://x.com/dimitratech/status/2122755643312361906",
+      "https://x.com/dimitratech/status/2122378841997873222"
+    ]
+  },
+  {
+    "day": 11,
+    "date": "2026-12-11",
+    "time": "22:00",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Six Signs Your Data Stack Will Struggle in an Audit",
+    "format": "compact_bullet_post",
+    "text": "Audits rarely expose one dramatic failure. They expose small shortcuts living together.\n\n@dimitratech is building around connected records rather than isolated files.\n\nUse this quick stress test before the next buyer or regulator asks for proof 👇\n\n▪️ The same farmer has multiple IDs across systems.\n\n▪️ Plot boundaries exist, but no shipment links back to them.\n\n▪️ Risk screenshots are saved without the underlying case history.\n\n▪️ Supplier documents cannot be compared without manual rewriting.\n\n▪️ Lot changes depend on staff memory rather than recorded events.\n\n▪️ Corrected data replaces the old value without an audit trail.\n\nWhich warning sign would you investigate first?",
+    "sections": [
+      {
+        "heading": "Six Signs Your Data Stack Will Struggle in an Audit",
+        "bullets": [
+          "The same farmer has multiple IDs across systems.",
+          "Plot boundaries exist, but no shipment links back to them.",
+          "Risk screenshots are saved without the underlying case history.",
+          "Supplier documents cannot be compared without manual rewriting.",
+          "Lot changes depend on staff memory rather than recorded events.",
+          "Corrected data replaces the old value without an audit trail."
+        ]
+      }
+    ],
+    "imagePrompt": "Use case: infographic-diagram. Asset type: portrait 4:5 X social infographic. Style: tactile editorial field-evidence dossier assembled by hand, not a digital render. Materials: torn recycled kraft paper, off-white archival forms, graphite, wax pencil, linocut agriculture, tracing-paper maps, thread, staples, rubber stamps, imperfect photocopy grain and subtle fingerprints. Palette: agricultural forest green, warm paper, charcoal and a restrained vermilion risk accent. Composition: asymmetric human-made layout, believable scale, distinct visual hierarchy, plenty of breathing room. People: when present, documentary and imperfect, natural working poses, no plastic skin or stock-photo expressions. Constraints: no title text, no captions, no labels, no numbers, no UI, no glossy 3D, no neon glow, no futuristic holograms, no generic AI symmetry, no watermark, no invented brand marks. Branding: leave a quiet lower-right paper tab for the exact Dimitra logo overlay; do not generate the logo inside the artwork. Scene: A six-card audit stress-test board made from worn index cards, duplicated IDs, broken plot-to-lot string, loose screenshots, mismatched forms, memory note and overwritten record, using red stamps and green correction marks.",
+    "imageLocalPath": "images/dimitra-december-2026/day-11-six-audit-signs.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-11-six-audit-signs.png",
+    "sourceLinks": [
+      "https://dimitra.io/platform-overview/",
+      "https://dimitra.io/connected-farmer/",
+      "https://dimitra.io/connected-coffee2/",
+      "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/roles-and-responsibilities_en",
+      "https://x.com/dimitratech/status/2126385954906570864",
+      "https://x.com/dimitratech/status/2125989709046247825",
+      "https://x.com/dimitratech/status/2124945414218494046",
+      "https://x.com/dimitratech/status/2122755643312361906",
+      "https://x.com/dimitratech/status/2122378841997873222"
+    ]
+  },
+  {
+    "day": 12,
+    "date": "2026-12-12",
+    "time": "22:00",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Seven Handoffs Where Traceability Can Quietly Break",
+    "format": "compact_bullet_post",
+    "text": "Traceability usually survives the farm and fails during an ordinary handoff.\n\n@dimitratech keeps product identity connected as people, places, and lots change.\n\nWatch these seven transitions before a clean record becomes an unprovable shipment 👇\n\n▪️ Farmer to collecting agent.\n\n▪️ Collection point to cooperative intake.\n\n▪️ Delivery receipt to newly created lot.\n\n▪️ Wet processing to drying and grading.\n\n▪️ Warehouse transfer to container allocation.\n\n▪️ Exporter documentation to buyer reporting.\n\n▪️ Risk exception to corrective-action closure.\n\nWhere would you place the strongest control?",
+    "sections": [
+      {
+        "heading": "Seven Handoffs Where Traceability Can Quietly Break",
+        "bullets": [
+          "Farmer to collecting agent.",
+          "Collection point to cooperative intake.",
+          "Delivery receipt to newly created lot.",
+          "Wet processing to drying and grading.",
+          "Warehouse transfer to container allocation.",
+          "Exporter documentation to buyer reporting.",
+          "Risk exception to corrective-action closure."
+        ]
+      }
+    ],
+    "imagePrompt": "Use case: infographic-diagram. Asset type: portrait 4:5 X social infographic. Style: tactile editorial field-evidence dossier assembled by hand, not a digital render. Materials: torn recycled kraft paper, off-white archival forms, graphite, wax pencil, linocut agriculture, tracing-paper maps, thread, staples, rubber stamps, imperfect photocopy grain and subtle fingerprints. Palette: agricultural forest green, warm paper, charcoal and a restrained vermilion risk accent. Composition: asymmetric human-made layout, believable scale, distinct visual hierarchy, plenty of breathing room. People: when present, documentary and imperfect, natural working poses, no plastic skin or stock-photo expressions. Constraints: no title text, no captions, no labels, no numbers, no UI, no glossy 3D, no neon glow, no futuristic holograms, no generic AI symmetry, no watermark, no invented brand marks. Branding: leave a quiet lower-right paper tab for the exact Dimitra logo overlay; do not generate the logo inside the artwork. Scene: A horizontal seven-step physical process infographic built from torn paper stations and stamped transfer tickets, with green stitched thread crossing each handoff and one loose knot emphasized as the risk point.",
+    "imageLocalPath": "images/dimitra-december-2026/day-12-seven-handoffs.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-12-seven-handoffs.png",
+    "sourceLinks": [
+      "https://dimitra.io/platform-overview/",
+      "https://dimitra.io/connected-farmer/",
+      "https://dimitra.io/connected-coffee2/",
+      "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/roles-and-responsibilities_en",
+      "https://x.com/dimitratech/status/2126385954906570864",
+      "https://x.com/dimitratech/status/2125989709046247825",
+      "https://x.com/dimitratech/status/2124945414218494046",
+      "https://x.com/dimitratech/status/2122755643312361906",
+      "https://x.com/dimitratech/status/2122378841997873222"
+    ]
+  },
+  {
+    "day": 13,
+    "date": "2026-12-13",
+    "time": "22:00",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Six Questions Before Anyone Says EUDR Ready",
+    "format": "compact_bullet_post",
+    "text": "EUDR ready is easy to print on a slide and harder to defend shipment by shipment.\n\n@dimitratech connects mapping, supplier proof, risk review, and chain of custody.\n\nAsk these six practical questions and demand traceable evidence behind every answer 👇\n\n▪️ Can every relevant shipment be traced to its production plots?\n\n▪️ Are plot boundaries complete, current, and linked to the right suppliers?\n\n▪️ Can flagged risk be investigated and resolved with a visible trail?\n\n▪️ Do legality records match the producer and place of production?\n\n▪️ Can lot transformations be followed through collection, processing, and export?\n\n▪️ Can the team reproduce the answer quickly without rebuilding it manually?\n\nWhich question would reveal the biggest gap today?",
+    "sections": [
+      {
+        "heading": "Six Questions Before Anyone Says EUDR Ready",
+        "bullets": [
+          "Can every relevant shipment be traced to its production plots?",
+          "Are plot boundaries complete, current, and linked to the right suppliers?",
+          "Can flagged risk be investigated and resolved with a visible trail?",
+          "Do legality records match the producer and place of production?",
+          "Can lot transformations be followed through collection, processing, and export?",
+          "Can the team reproduce the answer quickly without rebuilding it manually?"
+        ]
+      }
+    ],
+    "imagePrompt": "Use case: infographic-diagram. Asset type: portrait 4:5 X social infographic. Style: tactile editorial field-evidence dossier assembled by hand, not a digital render. Materials: torn recycled kraft paper, off-white archival forms, graphite, wax pencil, linocut agriculture, tracing-paper maps, thread, staples, rubber stamps, imperfect photocopy grain and subtle fingerprints. Palette: agricultural forest green, warm paper, charcoal and a restrained vermilion risk accent. Composition: asymmetric human-made layout, believable scale, distinct visual hierarchy, plenty of breathing room. People: when present, documentary and imperfect, natural working poses, no plastic skin or stock-photo expressions. Constraints: no title text, no captions, no labels, no numbers, no UI, no glossy 3D, no neon glow, no futuristic holograms, no generic AI symmetry, no watermark, no invented brand marks. Branding: leave a quiet lower-right paper tab for the exact Dimitra logo overlay; do not generate the logo inside the artwork. Scene: A six-question readiness wheel assembled from layered kraft-paper wedges: plot, supplier, risk, legality, lot transformation and retrieval speed, surrounding a central shipment seal with hand-stamped green checks and one caution mark.",
+    "imageLocalPath": "images/dimitra-december-2026/day-13-six-eudr-questions.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-13-six-eudr-questions.png",
+    "sourceLinks": [
+      "https://dimitra.io/platform-overview/",
+      "https://dimitra.io/connected-farmer/",
+      "https://dimitra.io/connected-coffee2/",
+      "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/roles-and-responsibilities_en",
+      "https://x.com/dimitratech/status/2126385954906570864",
+      "https://x.com/dimitratech/status/2125989709046247825",
+      "https://x.com/dimitratech/status/2124945414218494046",
+      "https://x.com/dimitratech/status/2122755643312361906",
+      "https://x.com/dimitratech/status/2122378841997873222"
+    ]
+  }
+]

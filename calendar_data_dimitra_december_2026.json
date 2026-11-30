@@ -1,0 +1,142 @@
+{
+  "startDate": "2026-12-01",
+  "endDate": "2026-12-13",
+  "project": "Dimitra",
+  "cadence": "daily, 22:00 Asia/Kolkata, pending final Buffer authorization",
+  "composition": {
+    "longPosts": 9,
+    "compactBulletPosts": 4
+  },
+  "posts": [
+    {
+      "day": 1,
+      "date": "2026-12-01",
+      "time": "22:00",
+      "project": "Dimitra",
+      "title": "The EUDR Deadline Is Not the Real Deadline",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-december-2026/day-01-real-deadline.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-01-real-deadline.png"
+    },
+    {
+      "day": 2,
+      "date": "2026-12-02",
+      "time": "22:00",
+      "project": "Dimitra",
+      "title": "Traceability Usually Breaks After the Farm Gate",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-december-2026/day-02-after-farm-gate.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-02-after-farm-gate.png"
+    },
+    {
+      "day": 3,
+      "date": "2026-12-03",
+      "time": "22:00",
+      "project": "Dimitra",
+      "title": "One Evidence Base, Many Buyer Templates",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-december-2026/day-03-one-evidence-base.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-03-one-evidence-base.png"
+    },
+    {
+      "day": 4,
+      "date": "2026-12-04",
+      "time": "22:00",
+      "project": "Dimitra",
+      "title": "The Data Exists. The Connections Do Not.",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-december-2026/day-04-connections-not-data.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-04-connections-not-data.png"
+    },
+    {
+      "day": 5,
+      "date": "2026-12-05",
+      "time": "22:00",
+      "project": "Dimitra",
+      "title": "Buyers and Lenders Read the Same Farm Differently",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-december-2026/day-05-buyers-and-lenders.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-05-buyers-and-lenders.png"
+    },
+    {
+      "day": 6,
+      "date": "2026-12-06",
+      "time": "22:00",
+      "project": "Dimitra",
+      "title": "Offline-First Is Not a Feature. It Is the Field Reality.",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-december-2026/day-06-offline-first.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-06-offline-first.png"
+    },
+    {
+      "day": 7,
+      "date": "2026-12-07",
+      "time": "22:00",
+      "project": "Dimitra",
+      "title": "A Polygon Is Not a Due-Diligence System",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-december-2026/day-07-polygon-not-system.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-07-polygon-not-system.png"
+    },
+    {
+      "day": 8,
+      "date": "2026-12-08",
+      "time": "22:00",
+      "project": "Dimitra",
+      "title": "A Red Risk Flag Is Only the Start of the Work",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-december-2026/day-08-risk-to-remediation.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-08-risk-to-remediation.png"
+    },
+    {
+      "day": 9,
+      "date": "2026-12-09",
+      "time": "22:00",
+      "project": "Dimitra",
+      "title": "Traceability Becomes Valuable When It Protects the Contract",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-december-2026/day-09-contract-infrastructure.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-09-contract-infrastructure.png"
+    },
+    {
+      "day": 10,
+      "date": "2026-12-10",
+      "time": "22:00",
+      "project": "Dimitra",
+      "title": "Seven Things a Buyer Should See From One Shipment",
+      "format": "compact_bullet_post",
+      "imageLocalPath": "images/dimitra-december-2026/day-10-seven-shipment-answers.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-10-seven-shipment-answers.png"
+    },
+    {
+      "day": 11,
+      "date": "2026-12-11",
+      "time": "22:00",
+      "project": "Dimitra",
+      "title": "Six Signs Your Data Stack Will Struggle in an Audit",
+      "format": "compact_bullet_post",
+      "imageLocalPath": "images/dimitra-december-2026/day-11-six-audit-signs.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-11-six-audit-signs.png"
+    },
+    {
+      "day": 12,
+      "date": "2026-12-12",
+      "time": "22:00",
+      "project": "Dimitra",
+      "title": "Seven Handoffs Where Traceability Can Quietly Break",
+      "format": "compact_bullet_post",
+      "imageLocalPath": "images/dimitra-december-2026/day-12-seven-handoffs.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-12-seven-handoffs.png"
+    },
+    {
+      "day": 13,
+      "date": "2026-12-13",
+      "time": "22:00",
+      "project": "Dimitra",
+      "title": "Six Questions Before Anyone Says EUDR Ready",
+      "format": "compact_bullet_post",
+      "imageLocalPath": "images/dimitra-december-2026/day-13-six-eudr-questions.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-december-2026/day-13-six-eudr-questions.png"
+    }
+  ]
+}
