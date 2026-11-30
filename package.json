@@ -17,6 +17,7 @@
     "validate:dimitra-december": "node scripts/validate-dimitra-december.js",
     "dry-run:dimitra-december": "node scripts/dry-run-dimitra-december.js",
     "schedule:dimitra-december": "node scripts/schedule-dimitra-december.js --live",
+    "verify:dimitra-december": "node scripts/verify-dimitra-december-buffer.js",
     "test": "node --test scripts/posting-thread-core.test.js",
     "generate:dashboard": "node scripts/generate-active-dashboard.js"
   }

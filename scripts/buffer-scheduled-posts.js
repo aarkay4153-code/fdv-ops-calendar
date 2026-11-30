@@ -32,7 +32,10 @@ async function listScheduledPosts({ apiKey, channelId, start, end }) {
           query ScheduledPosts($input: PostsInput!, $first: Int!, $after: String) {
             posts(input: $input, first: $first, after: $after) {
               edges {
-                node { id status dueAt text channelId }
+                node {
+                  id status dueAt text channelId
+                  assets { id mimeType source status type }
+                }
               }
               pageInfo { endCursor hasNextPage }
             }
