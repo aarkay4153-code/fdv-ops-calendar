@@ -1,0 +1,159 @@
+{
+  "startDate": "2026-12-30",
+  "endDate": "2027-01-13",
+  "project": "Dimitra",
+  "cadence": "One post daily, starting 2026-12-30, with a 15-minute later time each day from 18:00 through 21:30 IST.",
+  "timezone": "Asia/Kolkata",
+  "posts": [
+    {
+      "day": 1,
+      "date": "2026-12-30",
+      "time": "18:00",
+      "project": "Dimitra",
+      "title": "EUDR Readiness for Coffee and Commodity Supply Chains",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-batch-2026-12-30/01-eudr-readiness.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/01-eudr-readiness.png"
+    },
+    {
+      "day": 2,
+      "date": "2026-12-31",
+      "time": "18:15",
+      "project": "Dimitra",
+      "title": "Connected Farmer Platform Open Access",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-batch-2026-12-30/02-open-access.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/02-open-access.png"
+    },
+    {
+      "day": 3,
+      "date": "2027-01-01",
+      "time": "18:30",
+      "project": "Dimitra",
+      "title": "Farmer Data Ownership and Governance",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-batch-2026-12-30/03-data-ownership.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/03-data-ownership.png"
+    },
+    {
+      "day": 4,
+      "date": "2027-01-02",
+      "time": "18:45",
+      "project": "Dimitra",
+      "title": "AI Tools for Pest Prediction and Farm Insights",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-batch-2026-12-30/04-ai-farm-insights.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/04-ai-farm-insights.png"
+    },
+    {
+      "day": 5,
+      "date": "2027-01-03",
+      "time": "19:00",
+      "project": "Dimitra",
+      "title": "Satellite Monitoring and Deforestation Detection",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-batch-2026-12-30/05-satellite-monitoring.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/05-satellite-monitoring.png"
+    },
+    {
+      "day": 6,
+      "date": "2027-01-04",
+      "time": "19:15",
+      "project": "Dimitra",
+      "title": "Generating and Using Due Diligence Reports",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-batch-2026-12-30/06-due-diligence-report.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/06-due-diligence-report.png"
+    },
+    {
+      "day": 7,
+      "date": "2027-01-05",
+      "time": "19:30",
+      "project": "Dimitra",
+      "title": "Supply Chain Traceability and Chain of Custody",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-batch-2026-12-30/07-chain-of-custody.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/07-chain-of-custody.png"
+    },
+    {
+      "day": 8,
+      "date": "2027-01-06",
+      "time": "19:45",
+      "project": "Dimitra",
+      "title": "The Role of the $DMTR Token",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-batch-2026-12-30/08-dmtr-token-utility.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/08-dmtr-token-utility.png"
+    },
+    {
+      "day": 9,
+      "date": "2027-01-07",
+      "time": "20:00",
+      "project": "Dimitra",
+      "title": "Expanding Digital Records Across Many Commodities",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-batch-2026-12-30/09-commodity-coverage.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/09-commodity-coverage.png"
+    },
+    {
+      "day": 10,
+      "date": "2027-01-08",
+      "time": "20:15",
+      "project": "Dimitra",
+      "title": "Partnerships Supporting National and Regional Scale",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-batch-2026-12-30/10-local-partnerships.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/10-local-partnerships.png"
+    },
+    {
+      "day": 11,
+      "date": "2027-01-09",
+      "time": "20:30",
+      "project": "Dimitra",
+      "title": "Carbon Monitoring, Reporting, and Verification",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-batch-2026-12-30/11-carbon-mrv.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/11-carbon-mrv.png"
+    },
+    {
+      "day": 12,
+      "date": "2027-01-10",
+      "time": "20:45",
+      "project": "Dimitra",
+      "title": "What AgTech Recognition Says About Connected Farmer",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-batch-2026-12-30/12-agtech-recognition.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/12-agtech-recognition.png"
+    },
+    {
+      "day": 13,
+      "date": "2027-01-11",
+      "time": "21:00",
+      "project": "Dimitra",
+      "title": "Digital Farm Management for Smallholder Farmers",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-batch-2026-12-30/13-farm-management.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/13-farm-management.png"
+    },
+    {
+      "day": 14,
+      "date": "2027-01-12",
+      "time": "21:15",
+      "project": "Dimitra",
+      "title": "Blockchain for Immutable Agricultural Records",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-batch-2026-12-30/14-blockchain-records.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/14-blockchain-records.png"
+    },
+    {
+      "day": 15,
+      "date": "2027-01-13",
+      "time": "21:30",
+      "project": "Dimitra",
+      "title": "Preparing Cooperatives for Buyer and Lender Requirements",
+      "format": "long_x_post",
+      "imageLocalPath": "images/dimitra-batch-2026-12-30/15-cooperative-readiness.png",
+      "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/15-cooperative-readiness.png"
+    }
+  ]
+}

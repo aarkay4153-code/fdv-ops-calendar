@@ -1,0 +1,707 @@
+[
+  {
+    "day": 1,
+    "date": "2026-12-30",
+    "time": "18:00",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "EUDR Readiness for Coffee and Commodity Supply Chains",
+    "format": "long_x_post",
+    "text": "A shipment can look clean on paper and still fail the buyer’s most basic question: where did each lot grow?\n\n@dimitratech connects plot maps, satellite checks, and handling records so origin can be followed through the supply chain.\n\nHere’s what that kind of readiness asks of a cooperative 👇\n\n1. Start with the plot, not the shipment\n\nA broad statement about a region is rarely enough when a buyer needs to understand where a specific lot came from. The cooperative needs farm-level records that can be connected to the product moving downstream.\n\n▪️ Map the member plots linked to production.\n\n▪️ Keep farm and lot records connected as products are collected.\n\n▪️ Make origin evidence usable by the people who need to review it.\n\n2. Build evidence while the season is moving\n\nMapping after a buyer’s request can turn into a scramble. Records are more useful when they’re gathered as part of normal cooperative work, then kept current as the crop moves through handling.\n\n▪️ Satellite checks can add land-use context to mapped plots.\n\n▪️ Staff can flag missing or unclear farm information for follow-up.\n\n▪️ Each new season can build on records already in place.\n\n3. Let the report come from the records\n\nA due diligence report is strongest when it reflects the work already captured, rather than a separate paperwork exercise assembled at the last minute.\n\n▪️ Bring plot information, satellite evidence, and lot history together.\n\n▪️ Give exporters and buyers a clearer trail to review.\n\n▪️ Reduce the need to reconstruct the same evidence repeatedly.\n\n4. The practical test\n\nThe real test is whether a cooperative can answer “where did this lot come from?” with evidence that follows the product.\n\n▪️ What part of that chain is hardest to document today?",
+    "sections": [
+      {
+        "heading": "1. Start with the plot, not the shipment",
+        "bullets": [
+          "Map the member plots linked to production.",
+          "Keep farm and lot records connected as products are collected.",
+          "Make origin evidence usable by the people who need to review it."
+        ]
+      },
+      {
+        "heading": "2. Build evidence while the season is moving",
+        "bullets": [
+          "Satellite checks can add land-use context to mapped plots.",
+          "Staff can flag missing or unclear farm information for follow-up.",
+          "Each new season can build on records already in place."
+        ]
+      },
+      {
+        "heading": "3. Let the report come from the records",
+        "bullets": [
+          "Bring plot information, satellite evidence, and lot history together.",
+          "Give exporters and buyers a clearer trail to review.",
+          "Reduce the need to reconstruct the same evidence repeatedly."
+        ]
+      },
+      {
+        "heading": "4. The practical test",
+        "bullets": [
+          "What part of that chain is hardest to document today?"
+        ]
+      }
+    ],
+    "imageLocalPath": "images/dimitra-batch-2026-12-30/01-eudr-readiness.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/01-eudr-readiness.png",
+    "sourceLinks": [
+      "https://www.dimitra.io/"
+    ]
+  },
+  {
+    "day": 2,
+    "date": "2026-12-31",
+    "time": "18:15",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Connected Farmer Platform Open Access",
+    "format": "long_x_post",
+    "text": "Farm records shouldn’t begin and end inside a project office.\n\n@dimitratech has opened Connected Farmer for direct registration, giving growers and cooperatives a way to start building records themselves.\n\nLet’s look at what that change makes possible 👇\n\n1. Give farmers a place to begin\n\nA farmer should be able to start recording fields and activities without waiting for a program to arrive. A basic digital history can be useful even before a cooperative or buyer asks for it.\n\n▪️ Individual growers can begin with field mapping and farm records.\n\n▪️ Farmers choose what information they want to share.\n\n▪️ A record can grow over time instead of being created all at once.\n\n2. Make room for cooperative workflows\n\nA cooperative has a different job from an individual grower. It needs to manage member information, intake, processing, and lots while keeping the links between them clear.\n\n▪️ Cooperative tools can support member onboarding and shared operations.\n\n▪️ Intake and processing records help maintain a connected history.\n\n▪️ Additional capabilities can be added as needs become clearer.\n\n3. Start broad, deepen where needed\n\nThe supplied source describes support across more than 50 commodities, with more specialized workflows currently available for coffee and cacao. That gives organizations room to begin with common tools and build from there.\n\n▪️ Mapping and record keeping can serve many crop types.\n\n▪️ Coffee and cacao have more developed workflows in the supplied material.\n\n▪️ Groups can add capabilities as their operations demand them.\n\n4. Access is only the first step\n\nMaking registration open lowers the barrier to starting. The value comes when farmers and cooperatives keep using the records in everyday work.\n\n▪️ What would make a digital farm record worth maintaining for you?",
+    "sections": [
+      {
+        "heading": "1. Give farmers a place to begin",
+        "bullets": [
+          "Individual growers can begin with field mapping and farm records.",
+          "Farmers choose what information they want to share.",
+          "A record can grow over time instead of being created all at once."
+        ]
+      },
+      {
+        "heading": "2. Make room for cooperative workflows",
+        "bullets": [
+          "Cooperative tools can support member onboarding and shared operations.",
+          "Intake and processing records help maintain a connected history.",
+          "Additional capabilities can be added as needs become clearer."
+        ]
+      },
+      {
+        "heading": "3. Start broad, deepen where needed",
+        "bullets": [
+          "Mapping and record keeping can serve many crop types.",
+          "Coffee and cacao have more developed workflows in the supplied material.",
+          "Groups can add capabilities as their operations demand them."
+        ]
+      },
+      {
+        "heading": "4. Access is only the first step",
+        "bullets": [
+          "What would make a digital farm record worth maintaining for you?"
+        ]
+      }
+    ],
+    "imageLocalPath": "images/dimitra-batch-2026-12-30/02-open-access.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/02-open-access.png",
+    "sourceLinks": [
+      "https://www.dimitra.io/"
+    ]
+  },
+  {
+    "day": 3,
+    "date": "2027-01-01",
+    "time": "18:30",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Farmer Data Ownership and Governance",
+    "format": "long_x_post",
+    "text": "Farm data can open better market doors, or become one more thing taken out of a farmer’s hands.\n\n@dimitratech says growers own their records and decide when to share them with other parties.\n\nThat choice changes the relationship behind the data 👇\n\n1. Make ownership practical\n\nOwnership matters when it affects real choices: what a farmer records, who can see it, and whether it can be used for a new purpose.\n\n▪️ Farm records remain under the farmer’s control.\n\n▪️ Cooperative records belong to the organization that maintains them.\n\n▪️ Sharing should follow consent, not assumption.\n\n2. Collect once, use carefully\n\nFarmers and cooperative staff can be asked for the same information by buyers, lenders, and programs. Reusing well-governed records can reduce that repetition.\n\n▪️ A mapped plot may support several legitimate workflows.\n\n▪️ Each request should be clear about what information is needed.\n\n▪️ Sensitive details should not travel just because a record exists.\n\n3. Build a useful farm history\n\nA digital record becomes more valuable when it connects fields, activities, and harvests across seasons. It gives the farmer a reference point, not just a form to fill in for someone else.\n\n▪️ Records can help farmers review their own operations.\n\n▪️ Selected information can be shared with buyers or lenders.\n\n▪️ A consistent history can make later requests easier to answer.\n\n4. Trust has to be earned in use\n\nThe promise of data ownership is credible only if people understand and can exercise their choices.\n\n▪️ What would you want to control before sharing your farm data?",
+    "sections": [
+      {
+        "heading": "1. Make ownership practical",
+        "bullets": [
+          "Farm records remain under the farmer’s control.",
+          "Cooperative records belong to the organization that maintains them.",
+          "Sharing should follow consent, not assumption."
+        ]
+      },
+      {
+        "heading": "2. Collect once, use carefully",
+        "bullets": [
+          "A mapped plot may support several legitimate workflows.",
+          "Each request should be clear about what information is needed.",
+          "Sensitive details should not travel just because a record exists."
+        ]
+      },
+      {
+        "heading": "3. Build a useful farm history",
+        "bullets": [
+          "Records can help farmers review their own operations.",
+          "Selected information can be shared with buyers or lenders.",
+          "A consistent history can make later requests easier to answer."
+        ]
+      },
+      {
+        "heading": "4. Trust has to be earned in use",
+        "bullets": [
+          "What would you want to control before sharing your farm data?"
+        ]
+      }
+    ],
+    "imageLocalPath": "images/dimitra-batch-2026-12-30/03-data-ownership.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/03-data-ownership.png",
+    "sourceLinks": [
+      "https://www.dimitra.io/"
+    ]
+  },
+  {
+    "day": 4,
+    "date": "2027-01-02",
+    "time": "18:45",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "AI Tools for Pest Prediction and Farm Insights",
+    "format": "long_x_post",
+    "text": "A pest warning is useful only if it arrives before the damage is obvious.\n\n@dimitratech is bringing photo reading and farm-data assistance into Connected Farmer, with users reviewing suggestions before they are saved.\n\nLet’s see where AI could help on the farm 👇\n\n1. Spot risk early enough to respond\n\nFarm conditions change quickly. Models that combine field information with weather and pest patterns can help identify where attention may be needed sooner.\n\n▪️ Risk forecasts can help farmers watch for developing threats.\n\n▪️ Earlier notice may give people more time to assess a field.\n\n▪️ Any alert still needs to fit local conditions and judgment.\n\n2. Turn rough inputs into usable records\n\nFarm work doesn’t always arrive as neat typed data. A photo of handwritten notes or a plant symptom can be a more natural starting point.\n\n▪️ Photo tools can suggest a structured record.\n\n▪️ The user reviews the suggestion before saving it.\n\n▪️ AI assistance should reduce repetitive entry, not remove farmer oversight.\n\n3. Keep insights close to the farm history\n\nWhen analysis sits beside the same maps and records used for day-to-day management, a recommendation has more context than a detached alert.\n\n▪️ Farm data can help compare conditions across plots.\n\n▪️ Satellite inputs may highlight changes that need a closer look.\n\n▪️ Records can connect observations to later decisions.\n\n4. Assistance still needs a human check\n\nAI is most useful when it helps people notice, organize, and decide. It shouldn’t be presented as a substitute for local knowledge.\n\n▪️ Where would an earlier signal save the most effort on your farm?",
+    "sections": [
+      {
+        "heading": "1. Spot risk early enough to respond",
+        "bullets": [
+          "Risk forecasts can help farmers watch for developing threats.",
+          "Earlier notice may give people more time to assess a field.",
+          "Any alert still needs to fit local conditions and judgment."
+        ]
+      },
+      {
+        "heading": "2. Turn rough inputs into usable records",
+        "bullets": [
+          "Photo tools can suggest a structured record.",
+          "The user reviews the suggestion before saving it.",
+          "AI assistance should reduce repetitive entry, not remove farmer oversight."
+        ]
+      },
+      {
+        "heading": "3. Keep insights close to the farm history",
+        "bullets": [
+          "Farm data can help compare conditions across plots.",
+          "Satellite inputs may highlight changes that need a closer look.",
+          "Records can connect observations to later decisions."
+        ]
+      },
+      {
+        "heading": "4. Assistance still needs a human check",
+        "bullets": [
+          "Where would an earlier signal save the most effort on your farm?"
+        ]
+      }
+    ],
+    "imageLocalPath": "images/dimitra-batch-2026-12-30/04-ai-farm-insights.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/04-ai-farm-insights.png",
+    "sourceLinks": [
+      "https://www.dimitra.io/"
+    ]
+  },
+  {
+    "day": 5,
+    "date": "2027-01-03",
+    "time": "19:00",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Satellite Monitoring and Deforestation Detection",
+    "format": "long_x_post",
+    "text": "A satellite image is not a supply-chain record by itself.\n\n@dimitratech links plot checks to farm histories and shipment lots, giving land-use evidence the context it needs.\n\nHere’s how monitoring can travel from field to buyer 👇\n\n1. Begin with a mapped plot\n\nSatellite information becomes easier to interpret when there is a clear boundary to compare it against. Mapping gives the observation a location and an owner in the workflow.\n\n▪️ Plot boundaries create a reference for land-use checks.\n\n▪️ Historical and current imagery can help show change over time.\n\n▪️ Unclear results can be sent for local follow-up.\n\n2. Treat monitoring as a timeline\n\nA single check offers one moment. Ongoing monitoring can help teams see whether conditions have changed and when they may need to investigate.\n\n▪️ Regular reviews can surface issues earlier.\n\n▪️ Field teams can verify a flagged area on the ground.\n\n▪️ A history makes later questions easier to trace.\n\n3. Keep the evidence attached to the lot\n\nA mapped farm is only part of the story. Buyers also need to know which plots contributed to a specific harvest or shipment.\n\n▪️ Connect plots to the lots they produce.\n\n▪️ Carry relevant satellite evidence alongside origin records.\n\n▪️ Preserve that connection as products move through handling.\n\n4. Evidence needs context\n\nSatellite checks can strengthen a record, but they work best beside farm knowledge and handling history.\n\n▪️ What would make remote monitoring more useful to your cooperative?",
+    "sections": [
+      {
+        "heading": "1. Begin with a mapped plot",
+        "bullets": [
+          "Plot boundaries create a reference for land-use checks.",
+          "Historical and current imagery can help show change over time.",
+          "Unclear results can be sent for local follow-up."
+        ]
+      },
+      {
+        "heading": "2. Treat monitoring as a timeline",
+        "bullets": [
+          "Regular reviews can surface issues earlier.",
+          "Field teams can verify a flagged area on the ground.",
+          "A history makes later questions easier to trace."
+        ]
+      },
+      {
+        "heading": "3. Keep the evidence attached to the lot",
+        "bullets": [
+          "Connect plots to the lots they produce.",
+          "Carry relevant satellite evidence alongside origin records.",
+          "Preserve that connection as products move through handling."
+        ]
+      },
+      {
+        "heading": "4. Evidence needs context",
+        "bullets": [
+          "What would make remote monitoring more useful to your cooperative?"
+        ]
+      }
+    ],
+    "imageLocalPath": "images/dimitra-batch-2026-12-30/05-satellite-monitoring.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/05-satellite-monitoring.png",
+    "sourceLinks": [
+      "https://www.dimitra.io/"
+    ]
+  },
+  {
+    "day": 6,
+    "date": "2027-01-04",
+    "time": "19:15",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Generating and Using Due Diligence Reports",
+    "format": "long_x_post",
+    "text": "When a buyer asks for proof, a cooperative shouldn’t have to rebuild the season from scattered files.\n\n@dimitratech’s Due Diligence Reports draw on farm, satellite, and lot records already held in the platform.\n\nLet’s follow the evidence into the report 👇\n\n1. Gather the pieces buyers need to see\n\nA report is easier to review when its evidence is organized around the lot, rather than spread across unrelated files and messages.\n\n▪️ Include farm maps linked to the relevant production.\n\n▪️ Bring in satellite checks and handling records where available.\n\n▪️ Make the lot’s path understandable to a downstream reader.\n\n2. Build from work already done\n\nIf maps and lot records are maintained during the season, producing a report doesn’t have to mean starting from zero.\n\n▪️ Select the farms and lots tied to a shipment.\n\n▪️ Reuse current records rather than copying them into new forms.\n\n▪️ Check gaps before the report is shared.\n\n3. Make handoffs less fragile\n\nCooperatives, exporters, and buyers may all need to work from the same underlying evidence. A clear structure can reduce repeated interpretation at each handoff.\n\n▪️ Give exporters a consistent evidence package to pass on.\n\n▪️ Keep source records available for follow-up questions.\n\n▪️ Use the same process across shipments where it fits.\n\n4. The report reflects the routine\n\nA polished document cannot repair missing farm records. The strongest report grows naturally from careful work throughout the season.\n\n▪️ Which piece of evidence tends to take longest to assemble?",
+    "sections": [
+      {
+        "heading": "1. Gather the pieces buyers need to see",
+        "bullets": [
+          "Include farm maps linked to the relevant production.",
+          "Bring in satellite checks and handling records where available.",
+          "Make the lot’s path understandable to a downstream reader."
+        ]
+      },
+      {
+        "heading": "2. Build from work already done",
+        "bullets": [
+          "Select the farms and lots tied to a shipment.",
+          "Reuse current records rather than copying them into new forms.",
+          "Check gaps before the report is shared."
+        ]
+      },
+      {
+        "heading": "3. Make handoffs less fragile",
+        "bullets": [
+          "Give exporters a consistent evidence package to pass on.",
+          "Keep source records available for follow-up questions.",
+          "Use the same process across shipments where it fits."
+        ]
+      },
+      {
+        "heading": "4. The report reflects the routine",
+        "bullets": [
+          "Which piece of evidence tends to take longest to assemble?"
+        ]
+      }
+    ],
+    "imageLocalPath": "images/dimitra-batch-2026-12-30/06-due-diligence-report.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/06-due-diligence-report.png",
+    "sourceLinks": [
+      "https://www.dimitra.io/"
+    ]
+  },
+  {
+    "day": 7,
+    "date": "2027-01-05",
+    "time": "19:30",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Supply Chain Traceability and Chain of Custody",
+    "format": "long_x_post",
+    "text": "Coffee doesn’t stop being traceable when it leaves the farm gate.\n\n@dimitratech connects mapped origins with intake, processing, and shipment records across cooperative workflows.\n\nHere’s where chain of custody can break, and how records help 👇\n\n1. Keep the lot identifiable\n\nWhen harvests are collected and combined, origin information can become harder to follow. The workflow needs a way to retain the relationship between farms and lots.\n\n▪️ Record which member farms contribute to each lot.\n\n▪️ Keep the lot identity through collection and consolidation.\n\n▪️ Preserve details needed to trace it back later.\n\n2. Record what happens after harvest\n\nProcessing changes the product, but it shouldn’t erase its history. Standard records help explain what happened between farm and shipment.\n\n▪️ Log intake at collection points.\n\n▪️ Capture relevant processing and storage steps.\n\n▪️ Use consistent templates where they fit the crop and operation.\n\n3. Give buyers something they can follow\n\nBuyers need more than a claim of origin. They need a chain of records they can understand and check against the lot they receive.\n\n▪️ Link source plots to handling history.\n\n▪️ Keep evidence available for quality and compliance questions.\n\n▪️ Make the handoff from cooperative to exporter clearer.\n\n4. Traceability is a habit\n\nA chain is only as strong as its least-recorded handoff. Building the habit before a request arrives makes the whole supply chain easier to explain.\n\n▪️ Where does your traceability trail go quiet?",
+    "sections": [
+      {
+        "heading": "1. Keep the lot identifiable",
+        "bullets": [
+          "Record which member farms contribute to each lot.",
+          "Keep the lot identity through collection and consolidation.",
+          "Preserve details needed to trace it back later."
+        ]
+      },
+      {
+        "heading": "2. Record what happens after harvest",
+        "bullets": [
+          "Log intake at collection points.",
+          "Capture relevant processing and storage steps.",
+          "Use consistent templates where they fit the crop and operation."
+        ]
+      },
+      {
+        "heading": "3. Give buyers something they can follow",
+        "bullets": [
+          "Link source plots to handling history.",
+          "Keep evidence available for quality and compliance questions.",
+          "Make the handoff from cooperative to exporter clearer."
+        ]
+      },
+      {
+        "heading": "4. Traceability is a habit",
+        "bullets": [
+          "Where does your traceability trail go quiet?"
+        ]
+      }
+    ],
+    "imageLocalPath": "images/dimitra-batch-2026-12-30/07-chain-of-custody.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/07-chain-of-custody.png",
+    "sourceLinks": [
+      "https://www.dimitra.io/"
+    ]
+  },
+  {
+    "day": 8,
+    "date": "2027-01-06",
+    "time": "19:45",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "The Role of the $DMTR Token",
+    "format": "long_x_post",
+    "text": "A token has a stronger case when it serves a real workflow.\n\n@dimitratech positions $DMTR around access to selected reports, AI tools, and services in its agriculture ecosystem.\n\nLet’s separate platform utility from token speculation 👇\n\n1. Start with the service\n\nThe practical work happens in farm management, reporting, and analysis. The token’s role makes sense only when it connects to a service someone needs.\n\n▪️ Selected reports and tools have been associated with $DMTR use.\n\n▪️ Platform functions remain the core value for farmers and organizations.\n\n▪️ Token mechanics should be explained alongside the service they support.\n\n2. Connect activity to real operations\n\nA useful model links activity to actual work rather than treating every token movement as proof of product demand.\n\n▪️ Reporting and analysis can relate to agricultural workflows.\n\n▪️ The ecosystem includes app tools, satellite analytics, and record systems.\n\n▪️ Users should understand what a token enables.\n\n3. Keep expectations grounded\n\nA utility token does not remove the need to assess the platform itself. For farmers, the usefulness of the records and tools should come first.\n\n▪️ Consider the workflow before considering the token.\n\n▪️ Avoid treating utility as a promise of financial return.\n\n▪️ Keep product use separate from speculation.\n\n4. Usefulness is the test\n\nThe strongest case for $DMTR is a service that solves a real problem and is used for that reason.\n\n▪️ Which agricultural workflow should token utility support most clearly?",
+    "sections": [
+      {
+        "heading": "1. Start with the service",
+        "bullets": [
+          "Selected reports and tools have been associated with $DMTR use.",
+          "Platform functions remain the core value for farmers and organizations.",
+          "Token mechanics should be explained alongside the service they support."
+        ]
+      },
+      {
+        "heading": "2. Connect activity to real operations",
+        "bullets": [
+          "Reporting and analysis can relate to agricultural workflows.",
+          "The ecosystem includes app tools, satellite analytics, and record systems.",
+          "Users should understand what a token enables."
+        ]
+      },
+      {
+        "heading": "3. Keep expectations grounded",
+        "bullets": [
+          "Consider the workflow before considering the token.",
+          "Avoid treating utility as a promise of financial return.",
+          "Keep product use separate from speculation."
+        ]
+      },
+      {
+        "heading": "4. Usefulness is the test",
+        "bullets": [
+          "Which agricultural workflow should token utility support most clearly?"
+        ]
+      }
+    ],
+    "imageLocalPath": "images/dimitra-batch-2026-12-30/08-dmtr-token-utility.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/08-dmtr-token-utility.png",
+    "sourceLinks": [
+      "https://www.dimitra.io/"
+    ]
+  },
+  {
+    "day": 9,
+    "date": "2027-01-07",
+    "time": "20:00",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Expanding Digital Records Across Many Commodities",
+    "format": "long_x_post",
+    "text": "One farm-record system can’t be useful only to one crop.\n\n@dimitratech says Connected Farmer supports more than 50 commodities, with deeper workflows today for coffee and cacao.\n\nThat breadth matters for mixed cooperatives 👇\n\n1. Keep the basics useful across crops\n\nField mapping, activity records, and satellite checks are not limited to a single commodity. They can give many farm operations a common digital starting point.\n\n▪️ Map plots and maintain farm histories across crop types.\n\n▪️ Use core records even where specialized workflows are lighter.\n\n▪️ Keep information organized in one place where practical.\n\n2. Match depth to the real workflow\n\nThe source describes stronger specialized workflows for coffee and cacao. Broad support doesn’t mean every commodity has identical tools.\n\n▪️ Use crop-specific templates where they are available.\n\n▪️ Identify gaps before promising a full workflow.\n\n▪️ Let user needs guide what gets added next.\n\n3. Grow from one farm to a network\n\nA platform should support both an individual grower and a cooperative coordinating many members. The shared foundation makes expansion more manageable.\n\n▪️ Farmers can keep personal farm records.\n\n▪️ Cooperatives can organize member plots and operations.\n\n▪️ Teams can add advanced analysis as requirements grow.\n\n4. Breadth has to remain practical\n\nSupporting many commodities is a start; usefulness depends on how well the system fits each crop and its buyers.\n\n▪️ Which crop should be better served next?",
+    "sections": [
+      {
+        "heading": "1. Keep the basics useful across crops",
+        "bullets": [
+          "Map plots and maintain farm histories across crop types.",
+          "Use core records even where specialized workflows are lighter.",
+          "Keep information organized in one place where practical."
+        ]
+      },
+      {
+        "heading": "2. Match depth to the real workflow",
+        "bullets": [
+          "Use crop-specific templates where they are available.",
+          "Identify gaps before promising a full workflow.",
+          "Let user needs guide what gets added next."
+        ]
+      },
+      {
+        "heading": "3. Grow from one farm to a network",
+        "bullets": [
+          "Farmers can keep personal farm records.",
+          "Cooperatives can organize member plots and operations.",
+          "Teams can add advanced analysis as requirements grow."
+        ]
+      },
+      {
+        "heading": "4. Breadth has to remain practical",
+        "bullets": [
+          "Which crop should be better served next?"
+        ]
+      }
+    ],
+    "imageLocalPath": "images/dimitra-batch-2026-12-30/09-commodity-coverage.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/09-commodity-coverage.png",
+    "sourceLinks": [
+      "https://www.dimitra.io/"
+    ]
+  },
+  {
+    "day": 10,
+    "date": "2027-01-08",
+    "time": "20:15",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Partnerships Supporting National and Regional Scale",
+    "format": "long_x_post",
+    "text": "Agriculture technology scales only when local operations can use it.\n\n@dimitratech’s work with partners such as PT Surveyor Indonesia combines digital traceability tools with local verification capacity.\n\nLet’s see why the people around the platform matter 👇\n\n1. Pair tools with local knowledge\n\nNational and regional partners understand how farmers, cooperatives, and compliance processes work on the ground. That knowledge can shape how technology is used.\n\n▪️ Local teams know relationships and operating realities.\n\n▪️ Digital systems can organize mapping and traceability records.\n\n▪️ Verification work can connect records to local practice.\n\n2. Build around the supply chain\n\nA partnership becomes useful when it supports the actual path from farm to buyer, not just a technology demonstration.\n\n▪️ Focus on the commodities and groups involved.\n\n▪️ Give cooperatives a clear role in member mapping and records.\n\n▪️ Keep evidence connected to lots and downstream requirements.\n\n3. Learn from deployment\n\nWorking across different regions can reveal where the same process works and where it needs adjustment. Scale depends on learning, not simply copying.\n\n▪️ Adapt workflows to local operations.\n\n▪️ Use feedback to find missing steps and training needs.\n\n▪️ Keep responsibilities clear between technology and field partners.\n\n4. Reach is built together\n\nThe platform provides tools; partners help make those tools workable in real places.\n\n▪️ What should a strong local partner bring beyond access to a network?",
+    "sections": [
+      {
+        "heading": "1. Pair tools with local knowledge",
+        "bullets": [
+          "Local teams know relationships and operating realities.",
+          "Digital systems can organize mapping and traceability records.",
+          "Verification work can connect records to local practice."
+        ]
+      },
+      {
+        "heading": "2. Build around the supply chain",
+        "bullets": [
+          "Focus on the commodities and groups involved.",
+          "Give cooperatives a clear role in member mapping and records.",
+          "Keep evidence connected to lots and downstream requirements."
+        ]
+      },
+      {
+        "heading": "3. Learn from deployment",
+        "bullets": [
+          "Adapt workflows to local operations.",
+          "Use feedback to find missing steps and training needs.",
+          "Keep responsibilities clear between technology and field partners."
+        ]
+      },
+      {
+        "heading": "4. Reach is built together",
+        "bullets": [
+          "What should a strong local partner bring beyond access to a network?"
+        ]
+      }
+    ],
+    "imageLocalPath": "images/dimitra-batch-2026-12-30/10-local-partnerships.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/10-local-partnerships.png",
+    "sourceLinks": [
+      "https://www.dimitra.io/"
+    ]
+  },
+  {
+    "day": 11,
+    "date": "2027-01-09",
+    "time": "20:30",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Carbon Monitoring, Reporting, and Verification",
+    "format": "long_x_post",
+    "text": "Environmental claims are only as convincing as the evidence behind them.\n\n@dimitratech’s farm and forest records can also support carbon monitoring, reporting, and verification workflows.\n\nHere’s how compliance data may do more than one job 👇\n\n1. Begin with data already being collected\n\nFarm maps and activity logs can form a practical base for environmental programs. Reusing them can reduce duplicate collection when the purpose is clear and consented.\n\n▪️ Plot records can provide a location for monitoring.\n\n▪️ Activity logs can help document relevant changes.\n\n▪️ Data should be gathered for a clear purpose.\n\n2. Make outcomes verifiable\n\nCarbon and conservation claims need evidence that others can review. Digital records can help organize that evidence over time.\n\n▪️ Keep observations connected to specific plots.\n\n▪️ Record how monitoring was carried out.\n\n▪️ Make supporting information easier for partners to assess.\n\n3. Connect programs to communities\n\nEnvironmental programs involve people who live and work in the landscape. Monitoring should support accountability to those communities as well as funders and buyers.\n\n▪️ Local participation matters to conservation work.\n\n▪️ Clear records can support project reporting.\n\n▪️ Any potential value should be tied to verified outcomes, not assumed.\n\n4. Evidence needs to travel responsibly\n\nOne record system may support compliance and environmental reporting, but each use still needs proper governance.\n\n▪️ What would make carbon monitoring credible to your community?",
+    "sections": [
+      {
+        "heading": "1. Begin with data already being collected",
+        "bullets": [
+          "Plot records can provide a location for monitoring.",
+          "Activity logs can help document relevant changes.",
+          "Data should be gathered for a clear purpose."
+        ]
+      },
+      {
+        "heading": "2. Make outcomes verifiable",
+        "bullets": [
+          "Keep observations connected to specific plots.",
+          "Record how monitoring was carried out.",
+          "Make supporting information easier for partners to assess."
+        ]
+      },
+      {
+        "heading": "3. Connect programs to communities",
+        "bullets": [
+          "Local participation matters to conservation work.",
+          "Clear records can support project reporting.",
+          "Any potential value should be tied to verified outcomes, not assumed."
+        ]
+      },
+      {
+        "heading": "4. Evidence needs to travel responsibly",
+        "bullets": [
+          "What would make carbon monitoring credible to your community?"
+        ]
+      }
+    ],
+    "imageLocalPath": "images/dimitra-batch-2026-12-30/11-carbon-mrv.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/11-carbon-mrv.png",
+    "sourceLinks": [
+      "https://www.dimitra.io/"
+    ]
+  },
+  {
+    "day": 12,
+    "date": "2027-01-10",
+    "time": "20:45",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "What AgTech Recognition Says About Connected Farmer",
+    "format": "long_x_post",
+    "text": "Awards are easy to announce; harder to show what the product does in everyday farm work.\n\n@dimitratech’s Connected Farmer was named 2026 Overall AgTech Solution of the Year, recognizing work across mapping and traceability.\n\nLet’s look past the trophy at the platform itself 👇\n\n1. Look at what was recognized\n\nThe supplied source ties the award to farm mapping, traceability, and decision support, including deployments in more than 30 countries.\n\n▪️ Recognition can draw attention to a platform’s scope.\n\n▪️ The underlying work still needs to solve everyday problems.\n\n▪️ Deployment experience matters more than a trophy alone.\n\n2. Follow the same data through different jobs\n\nA platform’s strength may be in connecting simple farm records to larger supply-chain needs.\n\n▪️ A farmer’s harvest entry can support a farm history.\n\n▪️ Mapping and lot records can support traceability.\n\n▪️ The same foundation may feed documentation for buyers.\n\n3. Treat the award as a checkpoint\n\nRecognition can open a conversation, but it doesn’t prove every workflow is complete. Direct access and continued development are part of the next test.\n\n▪️ Broader registration can make tools easier to try.\n\n▪️ User feedback should shape what gets improved.\n\n▪️ New features need to work in real conditions.\n\n4. The product has to keep earning attention\n\nAn award is a moment; usefulness is a habit.\n\n▪️ What would you want to see Connected Farmer improve next?",
+    "sections": [
+      {
+        "heading": "1. Look at what was recognized",
+        "bullets": [
+          "Recognition can draw attention to a platform’s scope.",
+          "The underlying work still needs to solve everyday problems.",
+          "Deployment experience matters more than a trophy alone."
+        ]
+      },
+      {
+        "heading": "2. Follow the same data through different jobs",
+        "bullets": [
+          "A farmer’s harvest entry can support a farm history.",
+          "Mapping and lot records can support traceability.",
+          "The same foundation may feed documentation for buyers."
+        ]
+      },
+      {
+        "heading": "3. Treat the award as a checkpoint",
+        "bullets": [
+          "Broader registration can make tools easier to try.",
+          "User feedback should shape what gets improved.",
+          "New features need to work in real conditions."
+        ]
+      },
+      {
+        "heading": "4. The product has to keep earning attention",
+        "bullets": [
+          "What would you want to see Connected Farmer improve next?"
+        ]
+      }
+    ],
+    "imageLocalPath": "images/dimitra-batch-2026-12-30/12-agtech-recognition.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/12-agtech-recognition.png",
+    "sourceLinks": [
+      "https://www.dimitra.io/"
+    ]
+  },
+  {
+    "day": 13,
+    "date": "2027-01-11",
+    "time": "21:00",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Digital Farm Management for Smallholder Farmers",
+    "format": "long_x_post",
+    "text": "A farm app matters when it fits the day, not just the demo.\n\n@dimitratech’s Connected Farmer lets growers map fields, log activity, and keep records that can sync when connectivity returns.\n\nHere’s what useful farm management looks like 👇\n\n1. Replace scattered notes with a growing history\n\nA farmer’s knowledge is already there, often across notebooks, memory, and conversations. Digital tools can make that information easier to find later.\n\n▪️ Map fields and record crops, activities, and harvests.\n\n▪️ Keep a history that can carry across seasons.\n\n▪️ Make records useful to the farmer, not only outside reviewers.\n\n2. Design for the field, not perfect connectivity\n\nFarm work doesn’t pause because a signal disappears. The source describes mobile use that can capture information and sync when a connection returns.\n\n▪️ Enter records where the work happens.\n\n▪️ Keep the workflow usable in low-connectivity settings.\n\n▪️ Sync information later when service is available.\n\n3. Reduce the paperwork burden\n\nPhoto-based entry and AI assistance may help with repetitive tasks, while templates can make common cooperative workflows clearer.\n\n▪️ Use photos as a starting point for record entry.\n\n▪️ Review suggestions before accepting them.\n\n▪️ Spend less time recreating information already captured.\n\n4. Let the record become useful over time\n\nA few fields entered once won’t transform farm management. A reliable history can help a farmer see patterns and answer future questions.\n\n▪️ What would you want your farm record to remember?",
+    "sections": [
+      {
+        "heading": "1. Replace scattered notes with a growing history",
+        "bullets": [
+          "Map fields and record crops, activities, and harvests.",
+          "Keep a history that can carry across seasons.",
+          "Make records useful to the farmer, not only outside reviewers."
+        ]
+      },
+      {
+        "heading": "2. Design for the field, not perfect connectivity",
+        "bullets": [
+          "Enter records where the work happens.",
+          "Keep the workflow usable in low-connectivity settings.",
+          "Sync information later when service is available."
+        ]
+      },
+      {
+        "heading": "3. Reduce the paperwork burden",
+        "bullets": [
+          "Use photos as a starting point for record entry.",
+          "Review suggestions before accepting them.",
+          "Spend less time recreating information already captured."
+        ]
+      },
+      {
+        "heading": "4. Let the record become useful over time",
+        "bullets": [
+          "What would you want your farm record to remember?"
+        ]
+      }
+    ],
+    "imageLocalPath": "images/dimitra-batch-2026-12-30/13-farm-management.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/13-farm-management.png",
+    "sourceLinks": [
+      "https://www.dimitra.io/"
+    ]
+  },
+  {
+    "day": 14,
+    "date": "2027-01-12",
+    "time": "21:15",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Blockchain for Immutable Agricultural Records",
+    "format": "long_x_post",
+    "text": "A PDF can be edited. A trustworthy record needs a way to show if it changed.\n\n@dimitratech can anchor selected records on blockchain, adding a tamper-evident trail while keeping sensitive details controlled.\n\nLet’s see where that proof fits 👇\n\n1. Make changes detectable\n\nA tamper-evident record can help a reviewer see whether important information has been altered after it was created.\n\n▪️ Selected reports or transactions may be anchored on-chain.\n\n▪️ The record can retain evidence of its history.\n\n▪️ This supports auditability; it doesn’t prove every input was true.\n\n2. Keep the protocol beneath the workflow\n\nFarmers and cooperative staff need usable tools first. Protocol infrastructure can standardize how activity is recorded behind those workflows.\n\n▪️ Applications handle mapping and farm operations.\n\n▪️ Protocol components can support consistent accounting and records.\n\n▪️ On-chain elements complement off-chain information.\n\n3. Share proof without exposing everything\n\nVerifiability and privacy have to work together. Buyers may need confidence in origin without receiving every sensitive detail about a farmer.\n\n▪️ Share relevant evidence with the right parties.\n\n▪️ Keep personal and commercial information controlled.\n\n▪️ Use consent and purpose to guide what is disclosed.\n\n4. Proof is strongest when it has context\n\nAn immutable record can show that data stayed intact; the quality of the original information still matters.\n\n▪️ What should be verifiable without becoming public?",
+    "sections": [
+      {
+        "heading": "1. Make changes detectable",
+        "bullets": [
+          "Selected reports or transactions may be anchored on-chain.",
+          "The record can retain evidence of its history.",
+          "This supports auditability; it doesn’t prove every input was true."
+        ]
+      },
+      {
+        "heading": "2. Keep the protocol beneath the workflow",
+        "bullets": [
+          "Applications handle mapping and farm operations.",
+          "Protocol components can support consistent accounting and records.",
+          "On-chain elements complement off-chain information."
+        ]
+      },
+      {
+        "heading": "3. Share proof without exposing everything",
+        "bullets": [
+          "Share relevant evidence with the right parties.",
+          "Keep personal and commercial information controlled.",
+          "Use consent and purpose to guide what is disclosed."
+        ]
+      },
+      {
+        "heading": "4. Proof is strongest when it has context",
+        "bullets": [
+          "What should be verifiable without becoming public?"
+        ]
+      }
+    ],
+    "imageLocalPath": "images/dimitra-batch-2026-12-30/14-blockchain-records.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/14-blockchain-records.png",
+    "sourceLinks": [
+      "https://www.dimitra.io/"
+    ]
+  },
+  {
+    "day": 15,
+    "date": "2027-01-13",
+    "time": "21:30",
+    "project": "Dimitra",
+    "handle": "@dimitratech",
+    "title": "Preparing Cooperatives for Buyer and Lender Requirements",
+    "format": "long_x_post",
+    "text": "The worst time to start mapping farms is after a buyer asks for the records.\n\n@dimitratech’s Connected Farmer brings mapping, lot tracking, and reporting into cooperative workflows before requests land.\n\nHere’s how preparation can preserve options 👇\n\n1. Know what partners may ask for\n\nBuyers and lenders can request plot maps, origin details, and supporting evidence. A cooperative that understands those needs early has more time to respond well.\n\n▪️ List the records current partners expect.\n\n▪️ Find which member farms or lots are missing information.\n\n▪️ Keep evidence organized before the request arrives.\n\n2. Make mapping part of the routine\n\nIf mapping happens only during a compliance push, staff and farmers carry an extra burden. It’s easier to sustain when it fits intake and membership work.\n\n▪️ Train field agents and cooperative staff.\n\n▪️ Keep data-quality checks close to the work.\n\n▪️ Update records as farms and operations change.\n\n3. Use a foundation that can grow\n\nThe supplied source describes free Community and Cooperative editions as a way to begin building records, with additional capabilities available as needs grow.\n\n▪️ Start with mapping and basic record keeping.\n\n▪️ Add reporting or analysis when the workflow calls for it.\n\n▪️ Keep individual farm and cooperative records connected.\n\n4. Preparation can widen choices\n\nThe same records may help with compliance, quality claims, or finance conversations. That doesn’t guarantee a better deal, but it gives the cooperative a clearer starting point.\n\n▪️ Which partner request would you prepare for first?",
+    "sections": [
+      {
+        "heading": "1. Know what partners may ask for",
+        "bullets": [
+          "List the records current partners expect.",
+          "Find which member farms or lots are missing information.",
+          "Keep evidence organized before the request arrives."
+        ]
+      },
+      {
+        "heading": "2. Make mapping part of the routine",
+        "bullets": [
+          "Train field agents and cooperative staff.",
+          "Keep data-quality checks close to the work.",
+          "Update records as farms and operations change."
+        ]
+      },
+      {
+        "heading": "3. Use a foundation that can grow",
+        "bullets": [
+          "Start with mapping and basic record keeping.",
+          "Add reporting or analysis when the workflow calls for it.",
+          "Keep individual farm and cooperative records connected."
+        ]
+      },
+      {
+        "heading": "4. Preparation can widen choices",
+        "bullets": [
+          "Which partner request would you prepare for first?"
+        ]
+      }
+    ],
+    "imageLocalPath": "images/dimitra-batch-2026-12-30/15-cooperative-readiness.png",
+    "imageUrl": "https://aarkay4153-code.github.io/fdv-ops-calendar/images/dimitra-batch-2026-12-30/15-cooperative-readiness.png",
+    "sourceLinks": [
+      "https://www.dimitra.io/"
+    ]
+  }
+]
